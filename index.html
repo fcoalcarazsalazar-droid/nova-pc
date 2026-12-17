@@ -1,0 +1,2026 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="Computadoras de escritorio armadas por pedido en Guadalajara y Zapopan. 7 configuraciones con componentes y precios claros, anticipo del 75% por transferencia o Mercado Pago, garantía de armado de 1 año." />
+    <title>Nova PC Guadalajara — Computadoras armadas a tu medida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #eef3f9;
+        --bg-soft: #e3ebf5;
+        --surface: #ffffff;
+        --surface-2: #f4f8fc;
+        --ink: #0a1626;
+        --muted: #4c5f78;
+        --line: #d3deeb;
+        --accent: #0284c7;
+        --accent-strong: #0369a1;
+        --accent-soft: #e0f2fe;
+        --price: #047857;
+        --wa: #128c4a;
+        --wa-strong: #0d7339;
+        --gold: #b45309;
+        --shadow: 0 10px 30px rgba(10, 35, 66, .10);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #050b16;
+          --bg-soft: #081226;
+          --surface: #0b1729;
+          --surface-2: #0e1e36;
+          --ink: #eaf2fb;
+          --muted: #9db2c9;
+          --line: #1d3350;
+          --accent: #38bdf8;
+          --accent-strong: #7dd3fc;
+          --accent-soft: #0c2a44;
+          --price: #34d399;
+          --wa: #22c55e;
+          --wa-strong: #4ade80;
+          --gold: #fbbf24;
+          --shadow: 0 12px 34px rgba(0, 0, 0, .45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      h1, h2, h3, .display { font-family: "Sora", "Manrope", sans-serif; }
+      img { max-width: 100%; display: block; }
+      a { color: var(--accent-strong); }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(900px 420px at 85% -10%, rgba(56, 189, 248, .22), transparent 60%),
+          radial-gradient(700px 380px at 0% 110%, rgba(52, 211, 153, .14), transparent 55%),
+          linear-gradient(160deg, #071527 0%, #050b16 70%);
+        color: #eaf2fb;
+        overflow: hidden;
+      }
+      .hero-inner {
+        display: grid; grid-template-columns: 1.05fr .95fr; gap: 36px;
+        align-items: center; padding: 52px 0 60px;
+      }
+      .hero h1 { font-size: clamp(2rem, 5.2vw, 3.4rem); line-height: 1.08; margin: 0 0 16px; letter-spacing: -.01em; }
+      .hero h1 .hl { color: #38bdf8; }
+      .hero p.lead { font-size: clamp(1.02rem, 2vw, 1.2rem); color: #b9cde4; margin: 0 0 26px; max-width: 34rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 48px; padding: 12px 22px; border-radius: 999px;
+        font-weight: 800; font-size: 1rem; text-decoration: none; cursor: pointer;
+        border: 1px solid transparent; transition: transform .15s ease, background .15s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn-primary { background: #0284c7; color: #fff; }
+      .btn-primary:hover { background: #0369a1; }
+      .btn-wa { background: #16a34a; color: #fff; }
+      .btn-wa:hover { background: #128c4a; }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+      .btn-ghost:hover { border-color: var(--accent); }
+      .hero .btn-ghost { color: #eaf2fb; border-color: #2b4a73; }
+      .trust-row { display: flex; flex-wrap: wrap; gap: 10px 22px; list-style: none; margin: 0; padding: 0; color: #cfe2f5; font-weight: 600; font-size: .95rem; }
+      .trust-row li { display: flex; align-items: center; gap: 8px; }
+      .trust-row svg { flex: none; }
+      .hero-photo { border-radius: 22px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.5); border: 1px solid #1d3350; }
+      .hero-photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4/3.4; }
+      .hero-price { display: inline-flex; align-items: baseline; gap: 10px; background: rgba(56,189,248,.12); border: 1px solid rgba(56,189,248,.35); padding: 8px 16px; border-radius: 999px; margin-bottom: 20px; font-weight: 700; color: #bae6fd; }
+      .hero-price strong { font-family: "Sora", sans-serif; font-size: 1.25rem; color: #fff; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 56px 0; }
+      .section-head { max-width: 46rem; margin-bottom: 30px; }
+      .section-head h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin: 0 0 10px; line-height: 1.15; }
+      .section-head p { color: var(--muted); margin: 0; font-size: 1.05rem; }
+
+      /* ---------- Filters ---------- */
+      .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+      .chip {
+        min-height: 44px; padding: 10px 20px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font: inherit; font-weight: 700; font-size: .95rem;
+      }
+      .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+      @media (prefers-color-scheme: dark) { .chip[aria-pressed="true"] { color: #04121f; } }
+
+      /* ---------- Cards ---------- */
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      }
+      .card[hidden] { display: none; }
+      .card-photo { position: relative; }
+      .card-photo img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+      .tag {
+        position: absolute; top: 12px; left: 12px; background: rgba(4, 18, 31, .82); color: #fff;
+        font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+        padding: 6px 12px; border-radius: 999px;
+      }
+      .tag.pro { background: #b45309; }
+      .card-body { padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+      .card-body h3 { font-size: 1.35rem; margin: 0; }
+      .card-use { color: var(--muted); margin: 0; font-size: .98rem; }
+      .price-line { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+      .price { font-family: "Sora", sans-serif; font-size: 1.9rem; font-weight: 800; color: var(--price); }
+      .price-note { color: var(--muted); font-size: .88rem; font-weight: 600; }
+      .split {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+      }
+      .split div span { display: block; font-size: .76rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+      .split div strong { font-size: 1.05rem; }
+      .highlights { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; font-size: .95rem; }
+      .highlights li { display: flex; gap: 9px; align-items: flex-start; }
+      .highlights svg { flex: none; margin-top: 3px; }
+      .meta-line { color: var(--muted); font-size: .9rem; font-weight: 600; display: flex; gap: 8px; align-items: center; }
+      details.specs { border-top: 1px dashed var(--line); padding-top: 12px; }
+      details.specs summary { cursor: pointer; font-weight: 800; color: var(--accent-strong); min-height: 36px; display: flex; align-items: center; }
+      details.specs ul { margin: 10px 0 4px; padding-left: 18px; color: var(--muted); font-size: .93rem; display: grid; gap: 4px; }
+      details.specs ul strong { color: var(--ink); }
+      .card-actions { margin-top: auto; display: grid; gap: 9px; padding-top: 6px; }
+      .card-actions .btn { min-height: 48px; width: 100%; }
+      .btn-outline-wa { background: transparent; color: var(--wa); border-color: var(--wa); }
+      .btn-outline-wa:hover { background: rgba(34, 197, 94, .10); }
+      .btn-linklike { background: none; border: none; color: var(--accent-strong); font: inherit; font-weight: 700; cursor: pointer; min-height: 40px; text-decoration: underline; text-underline-offset: 3px; }
+
+      /* ---------- Monitor opcional en tarjeta ---------- */
+      .monitor-opt { display: grid; gap: 8px; }
+      .monitor-toggle {
+        display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
+        padding: 12px 14px; border-radius: 12px; cursor: pointer; font: inherit;
+        border: 1.5px dashed var(--line); background: var(--surface-2); color: var(--ink);
+        min-height: 56px; transition: border-color .15s ease, background .15s ease;
+      }
+      .monitor-toggle:hover { border-color: var(--accent); }
+      .monitor-toggle svg { flex: none; color: var(--accent-strong); }
+      .monitor-toggle .mon-text { flex: 1; display: grid; gap: 1px; min-width: 0; }
+      .monitor-toggle .mon-text strong { font-size: .95rem; }
+      .monitor-toggle .mon-text small { color: var(--muted); font-size: .82rem; }
+      .monitor-toggle .mon-price { font-family: "Sora", sans-serif; font-weight: 800; color: var(--price); white-space: nowrap; font-size: 1.02rem; }
+      .monitor-toggle[aria-pressed="true"] { border-style: solid; border-color: var(--price); background: var(--surface-2); }
+      .monitor-toggle[aria-pressed="true"] svg { color: var(--price); }
+      .card-total { margin: 0; background: var(--accent-soft); border-radius: 10px; padding: 11px 14px; font-size: .93rem; }
+      .card-total[hidden] { display: none; }
+      .card-total strong { color: var(--price); font-family: "Sora", sans-serif; font-size: 1.15rem; }
+      .card-total span { color: var(--muted); font-size: .88rem; }
+      .mp-monitor-note { margin: 0; font-size: .88rem; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+      .mp-monitor-note[hidden] { display: none; }
+      .mp-monitor-note strong { color: var(--ink); }
+
+      /* ---------- Factura en detalle ---------- */
+      .factura-opt { display: grid; gap: 9px; border-top: 1px dashed var(--line); padding-top: 13px; }
+      .factura-opt .fq-label { font-weight: 800; font-size: .98rem; }
+      .factura-fields--detail .factura-grid { grid-template-columns: 1fr; }
+      .factura-fields--detail .form-actions { margin-top: 12px; }
+
+      /* ---------- Datos del comprador en detalle ---------- */
+      .buyer-opt { display: grid; gap: 9px; border-top: 1px dashed var(--line); padding-top: 13px; }
+      .buyer-opt .fq-label { font-weight: 800; font-size: .98rem; }
+      .buyer-help { margin: 0; color: var(--muted); font-size: .92rem; }
+      .buyer-fields { display: grid; gap: 12px; }
+
+      /* ---------- Flujo guiado por pasos ---------- */
+      .flow-steps { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 22px; padding: 0; }
+      .flow-steps li { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-weight: 700; font-size: .88rem; }
+      .flow-steps li.current { background: var(--accent); border-color: var(--accent); color: #fff; }
+      @media (prefers-color-scheme: dark) { .flow-steps li.current { color: #04121f; } }
+      .flow-steps li.done { color: var(--price); border-color: var(--price); }
+      .flow-note { margin: 0; color: var(--muted); font-size: .9rem; text-align: center; }
+      .pay-lock-note { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px; font-size: .93rem; margin: 0 0 14px; }
+      .pay-lock-note[hidden] { display: none; }
+      .pay-unlocked { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 12px; padding: 14px 16px; font-weight: 700; margin: 0 0 20px; }
+      .pay-unlocked[hidden] { display: none; }
+      .btn.is-locked { opacity: .55; }
+
+      /* ---------- Steps / status ---------- */
+      .band { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; counter-reset: step; }
+      .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+      .step-num {
+        width: 42px; height: 42px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong);
+        display: flex; align-items: center; justify-content: center; font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.1rem; margin-bottom: 12px;
+      }
+      .step h3 { margin: 0 0 8px; font-size: 1.08rem; }
+      .step p { margin: 0; color: var(--muted); font-size: .95rem; }
+      .status-track { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; margin-top: 30px; }
+      .status-node { position: relative; padding: 26px 16px 4px; text-align: left; }
+      .status-node::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 3px; background: var(--line); }
+      .status-node::after { content: ""; position: absolute; top: 2px; left: 16px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg-soft); }
+      .status-node strong { display: block; font-family: "Sora", sans-serif; margin-bottom: 4px; }
+      .status-node span { color: var(--muted); font-size: .92rem; }
+
+      /* ---------- Payment ---------- */
+      .pay-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+      .pay-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
+      .pay-card h3 { margin: 0 0 6px; font-size: 1.25rem; display: flex; align-items: center; gap: 10px; }
+      .pay-card > p { color: var(--muted); margin: 0 0 18px; }
+      .acct { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+      .acct span { display: block; font-size: .78rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+      .acct .numrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .acct code { font-size: 1.08rem; font-weight: 700; letter-spacing: .02em; word-break: break-all; }
+      .copy-btn {
+        flex: none; min-height: 40px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--accent); background: transparent; color: var(--accent-strong);
+        font: inherit; font-weight: 800; font-size: .88rem;
+      }
+      .copy-btn.copied { background: var(--accent); color: #fff; }
+      .holder { color: var(--muted); font-size: .95rem; margin: 4px 0 0; }
+      .pay-note { display: flex; gap: 10px; background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; font-size: .95rem; margin-top: 16px; }
+      .pay-note svg { flex: none; margin-top: 2px; }
+
+      /* ---------- Order form ---------- */
+      .order-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 28px; }
+      .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .field { display: grid; gap: 7px; }
+      .field.full { grid-column: 1 / -1; }
+      .field label { font-weight: 800; font-size: .92rem; }
+      .field input, .field select, .field textarea {
+        font: inherit; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line);
+        background: var(--surface-2); color: var(--ink); min-height: 48px; width: 100%;
+      }
+      .field textarea { min-height: 84px; resize: vertical; }
+      .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .radio-row { display: flex; flex-wrap: wrap; gap: 10px; }
+      .radio-pill { position: relative; }
+      .radio-pill input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+      .radio-pill span {
+        display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--surface-2); font-weight: 700; cursor: pointer;
+      }
+      .radio-pill input:checked + span { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .radio-pill input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .order-summary { background: var(--surface-2); border: 1px dashed var(--line); border-radius: 12px; padding: 14px 16px; font-size: .98rem; }
+      .order-summary strong { color: var(--price); }
+
+      /* ---------- Opciones de paquetería (cotización en vivo) ---------- */
+      .ship-options { display: grid; gap: 10px; }
+      .ship-options[hidden] { display: none; }
+      .ship-options .ship-title { font-weight: 800; font-size: .95rem; margin: 0; }
+      .ship-opt { position: relative; display: block; cursor: pointer; }
+      .ship-opt input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+      .ship-opt .ship-card {
+        display: flex; align-items: center; gap: 12px; min-height: 62px; padding: 12px 16px;
+        border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface);
+      }
+      .ship-opt input:checked + .ship-card { border-color: var(--accent); background: var(--accent-soft); }
+      .ship-opt input:focus-visible + .ship-card { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .ship-opt .ship-name { flex: 1; display: grid; gap: 1px; min-width: 0; }
+      .ship-opt .ship-name strong { font-size: 1rem; }
+      .ship-opt .ship-name small { color: var(--muted); font-size: .85rem; }
+      .ship-opt .ship-best { font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--price); }
+      .ship-opt .ship-price { font-family: "Sora", sans-serif; font-weight: 800; color: var(--price); font-size: 1.05rem; white-space: nowrap; }
+      .factura-fields { background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+      .factura-fields[hidden] { display: none; }
+      .factura-fields .factura-help { margin: 0 0 14px; color: var(--muted); font-size: .94rem; }
+      .factura-fields .factura-help strong { color: var(--ink); }
+      .factura-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .factura-note { margin: 14px 0 0; font-size: .9rem; color: var(--muted); background: var(--accent-soft); border-radius: 10px; padding: 11px 13px; }
+      @media (max-width: 860px) { .factura-grid { grid-template-columns: 1fr; } }
+      .factura-fields input[type="text"] { text-transform: uppercase; }
+      .factura-fields input.no-upper { text-transform: none; }
+      .form-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+      .form-error { color: #dc2626; font-weight: 700; min-height: 1.2em; margin: 0; }
+      @media (prefers-color-scheme: dark) { .form-error { color: #f87171; } }
+
+      /* ---------- A tu presupuesto ---------- */
+      .custom { background: linear-gradient(160deg, #071527 0%, #050b16 75%); color: #eaf2fb; }
+      .custom-layout { display: grid; grid-template-columns: .92fr 1.08fr; gap: 32px; align-items: start; }
+      .custom-copy h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin: 0 0 12px; line-height: 1.15; }
+      .custom-copy h2 .hl { color: #38bdf8; }
+      .custom-copy > p { color: #b9cde4; margin: 0 0 22px; font-size: 1.05rem; }
+      .budget-tiers { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
+      .budget-tiers li {
+        display: flex; gap: 14px; align-items: baseline; padding: 13px 16px;
+        background: rgba(56, 189, 248, .08); border: 1px solid rgba(56, 189, 248, .22); border-radius: 12px;
+      }
+      .budget-tiers strong { font-family: "Sora", sans-serif; color: #7dd3fc; white-space: nowrap; font-size: .98rem; }
+      .budget-tiers span { color: #d7e6f5; font-size: .95rem; }
+      .custom-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; color: #cfe2f5; font-weight: 600; font-size: .95rem; }
+      .custom-points li { display: flex; gap: 9px; align-items: flex-start; }
+      .custom-points svg { flex: none; margin-top: 3px; }
+      .custom .order-box { color: var(--ink); }
+      .budget-input-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; }
+      .budget-prefix { position: relative; }
+      .budget-prefix::before {
+        content: "$"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+        font-weight: 800; color: var(--muted); pointer-events: none;
+      }
+      .budget-prefix input { padding-left: 30px !important; font-weight: 700; }
+      .budget-suffix { font-weight: 800; color: var(--muted); font-size: .9rem; }
+      input[type="range"].budget-range { width: 100%; accent-color: var(--accent); min-height: 32px; padding: 0 !important; border: none !important; background: transparent !important; }
+      .budget-quick { display: flex; flex-wrap: wrap; gap: 8px; }
+      .budget-quick button {
+        min-height: 38px; padding: 7px 14px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font: inherit; font-weight: 700; font-size: .88rem;
+      }
+      .budget-quick button:hover { border-color: var(--accent); color: var(--accent-strong); }
+      .budget-hint { background: var(--accent-soft); border-radius: 12px; padding: 13px 16px; font-size: .95rem; margin: 0; }
+      .budget-hint strong { color: var(--accent-strong); }
+
+      /* ---------- FAQ ---------- */
+      .faq { display: grid; gap: 12px; max-width: 52rem; }
+      .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 6px 20px; }
+      .faq summary { cursor: pointer; font-weight: 800; font-family: "Sora", sans-serif; min-height: 48px; display: flex; align-items: center; }
+      .faq p { color: var(--muted); margin: 0 0 16px; }
+
+      /* ---------- Vistas (inicio / detalle / pedido) ---------- */
+      .view[hidden] { display: none !important; }
+      .detail-wrap { max-width: 1020px; }
+      .back-btn {
+        display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 18px;
+        border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font: inherit; font-weight: 800; cursor: pointer; margin-bottom: 22px;
+      }
+      .back-btn:hover { border-color: var(--accent); color: var(--accent-strong); }
+      .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; }
+      .detail-photo { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
+      .detail-photo img { width: 100%; aspect-ratio: 16/11; object-fit: cover; }
+      .detail-info { display: flex; flex-direction: column; gap: 13px; }
+      .detail-info h2 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); margin: 0; line-height: 1.12; }
+      .tag-static {
+        align-self: flex-start; background: var(--accent-soft); color: var(--accent-strong);
+        font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+        padding: 6px 12px; border-radius: 999px;
+      }
+      .detail-specs { margin-top: 34px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; box-shadow: var(--shadow); }
+      .detail-specs h3 { margin: 0 0 12px; font-size: 1.2rem; }
+      .detail-specs ul { margin: 0; padding-left: 18px; color: var(--muted); display: grid; gap: 5px; }
+      .detail-specs ul strong { color: var(--ink); }
+      .detail-alt { margin-top: 22px; font-size: 1rem; }
+      .detail-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+      @media (max-width: 860px) { .detail-grid { grid-template-columns: 1fr; } }
+
+      footer { border-top: 1px solid var(--line); padding: 34px 0 90px; color: var(--muted); }
+      footer .foot-grid { display: flex; flex-wrap: wrap; gap: 18px 40px; justify-content: space-between; align-items: flex-start; }
+      footer strong { color: var(--ink); font-family: "Sora", sans-serif; }
+
+      .wa-float {
+        position: fixed; right: 18px; z-index: 50;
+        bottom: calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        width: 60px; height: 60px; border-radius: 50%; background: #16a34a; color: #fff;
+        display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(0,0,0,.32);
+        text-decoration: none;
+      }
+      .wa-float:hover { background: #128c4a; }
+
+      @media (max-width: 860px) {
+        .hero-inner { grid-template-columns: 1fr; padding: 38px 0 44px; }
+        .hero-photo img { aspect-ratio: 16/10; }
+        .pay-grid, .form-grid, .custom-layout { grid-template-columns: 1fr; }
+        section { padding: 42px 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= HERO ================= -->
+    <header class="hero view" data-view="inicio">
+      <div class="wrap hero-inner">
+        <div>
+          <div class="hero-price">Armadas por pedido en GDL · desde <strong>$7,900</strong></div>
+          <h1>Tu computadora, armada a tu medida en <span class="hl">Guadalajara</span></h1>
+          <p class="lead">Piezas nuevas, componentes a la vista y precio cerrado antes de pagar. Apartas con el 75% por transferencia —sin comisión— o con tarjeta por Mercado Pago, y el resto lo pagas cuando te la entregamos.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#computadoras">Ver las 7 computadoras</a>
+            <a class="btn btn-ghost" href="#a-tu-presupuesto">Armar una a mi presupuesto</a>
+            <a class="btn btn-wa" href="https://wa.me/523321121515?text=Hola%2C%20quiero%20informes%20de%20una%20computadora%20armada" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.84-.21-.42-.43-.36-.59-.37h-.5c-.17 0-.45.06-.68.31-.23.25-.88.86-.88 2.13 0 1.27.93 2.5 1.06 2.67.13.17 1.83 2.79 4.43 3.91.62.27 1.1.43 1.48.55.62.2 1.19.17 1.63.1.5-.07 1.52-.62 1.84-1.22.32-.6.32-1.11.22-1.22-.1-.1-.23-.16-.48-.29"/></svg>
+              Preguntar por WhatsApp
+            </a>
+          </div>
+          <ul class="trust-row">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Garantía de armado de 1 año</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Todas con WiFi y piezas nuevas</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Envío gratis en GDL, Zapopan y Tonalá</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/gamer-pro-foto.jpg" alt="Computadora gamer armada con iluminación RGB junto a su monitor" />
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= CATÁLOGO ================= -->
+    <section id="computadoras" class="view" data-view="inicio">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Las 7 configuraciones</h2>
+          <p>Cada una se arma por pedido con piezas nuevas. Toca «Ver detalles y apartar» en la que te interese para abrir su página: ahí revisas pieza por pieza lo que estás pagando, agregas su monitor sugerido si lo quieres y eliges cómo apartarla. ¿Ninguna te queda exacta? <a href="#a-tu-presupuesto"><strong>Dinos tu presupuesto y te armamos una personalizada</strong></a>.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar por uso">
+          <button class="chip" type="button" data-filter="todas" aria-pressed="true">Todas</button>
+          <button class="chip" type="button" data-filter="escuela" aria-pressed="false">Escuela</button>
+          <button class="chip" type="button" data-filter="trabajo" aria-pressed="false">Trabajo y oficina</button>
+          <button class="chip" type="button" data-filter="juegos" aria-pressed="false">Juegos</button>
+          <button class="chip" type="button" data-filter="arquitectura" aria-pressed="false">Arquitectura y 3D</button>
+        </div>
+        <div class="grid" id="cards"></div>
+      </div>
+    </section>
+
+    <!-- ================= DETALLE DE COMPUTADORA ================= -->
+    <section class="view" id="detalle" data-view="detalle" hidden>
+      <div class="wrap detail-wrap">
+        <div id="detail-content"></div>
+      </div>
+    </section>
+
+    <!-- ================= A TU PRESUPUESTO ================= -->
+    <section class="custom view" id="a-tu-presupuesto" data-view="inicio">
+      <div class="wrap custom-layout">
+        <div class="custom-copy">
+          <h2>¿No sabes cuál elegir? Te armamos una <span class="hl">a tu presupuesto</span></h2>
+          <p>Dinos cuánto quieres invertir y para qué la vas a usar. Con eso te proponemos el paquete ideal para tu dinero: la mejor combinación de procesador, memoria, disco y tarjeta de video que alcance con tu presupuesto, con precio cerrado antes de pagar.</p>
+          <ul class="budget-tiers">
+            <li><strong>$7,900 – $12,500</strong><span>Escuela, tareas, internet y Office sin que se trabe.</span></li>
+            <li><strong>$12,500 – $27,500</strong><span>Prepa, universidad y trabajo todo el día, con disco rápido y buena memoria.</span></li>
+            <li><strong>$27,500 – $31,400</strong><span>Juegos en 1080p y arquitectura con tarjeta de video dedicada.</span></li>
+            <li><strong>$56,200 en adelante</strong><span>Lo más potente: juegos en alta calidad, streaming y renders pesados.</span></li>
+          </ul>
+          <ul class="custom-points">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Cotización sin compromiso, directo por WhatsApp</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mismas reglas: anticipo del 75%, garantía de armado de 1 año y piezas nuevas</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Si tu presupuesto queda entre dos modelos, lo ajustamos pieza por pieza</li>
+          </ul>
+        </div>
+        <form class="order-box" id="custom-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-name">Tu nombre</label>
+              <input id="c-name" name="cname" type="text" autocomplete="name" placeholder="Nombre y apellido" required />
+            </div>
+            <div class="field">
+              <label for="c-email">Tu correo electrónico</label>
+              <input id="c-email" name="cemail" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required />
+            </div>
+            <div class="field full">
+              <label for="c-budget">¿Cuál es tu presupuesto?</label>
+              <div class="budget-input-row">
+                <div class="budget-prefix">
+                  <input id="c-budget" name="budget" type="number" inputmode="numeric" min="1000" max="200000" step="100" value="15000" required />
+                </div>
+                <span class="budget-suffix">MXN</span>
+              </div>
+              <input class="budget-range" id="c-budget-range" type="range" min="5000" max="70000" step="500" value="15000" aria-label="Ajusta tu presupuesto" />
+              <div class="budget-quick" aria-label="Presupuestos rápidos">
+                <button type="button" data-budget="10000">$10,000</button>
+                <button type="button" data-budget="15000">$15,000</button>
+                <button type="button" data-budget="25000">$25,000</button>
+                <button type="button" data-budget="35000">$35,000</button>
+                <button type="button" data-budget="60000">$60,000</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="c-use">¿Para qué la vas a usar?</label>
+              <select id="c-use" name="use">
+                <option value="Escuela y tareas">Escuela y tareas</option>
+                <option value="Trabajo y oficina">Trabajo y oficina</option>
+                <option value="Juegos">Juegos</option>
+                <option value="Arquitectura, diseño y 3D">Arquitectura, diseño y 3D</option>
+                <option value="Edición de video y streaming">Edición de video y streaming</option>
+                <option value="Otro / todavía no sé">Otro / todavía no sé</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-monitor">¿Necesitas monitor?</label>
+              <select id="c-monitor" name="cmonitor">
+                <option value="Todavía no sé">Todavía no sé</option>
+                <option value="Sí, inclúyanlo en la cotización">Sí, inclúyanlo en la cotización</option>
+                <option value="No, ya tengo monitor">No, ya tengo monitor</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-factura">¿Requieres factura?</label>
+              <select id="c-factura" name="cfactura">
+                <option value="Todavía no sé">Todavía no sé</option>
+                <option value="Sí, requiero factura">Sí, requiero factura</option>
+                <option value="No necesito factura">No necesito factura</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="c-notes">Cuéntanos más (opcional)</label>
+              <textarea id="c-notes" name="cnotes" placeholder="Ej. juego Fortnite y hago tareas, la quiero para mi despacho de arquitectura, necesito que dure varios años…"></textarea>
+            </div>
+            <div class="field full">
+              <p class="budget-hint" id="budget-hint" aria-live="polite"></p>
+            </div>
+          </div>
+          <p class="form-error" id="custom-error" role="alert"></p>
+          <div class="form-actions">
+            <button class="btn btn-wa" type="submit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.84-.21-.42-.43-.36-.59-.37h-.5c-.17 0-.45.06-.68.31-.23.25-.88.86-.88 2.13 0 1.27.93 2.5 1.06 2.67.13.17 1.83 2.79 4.43 3.91.62.27 1.1.43 1.48.55.62.2 1.19.17 1.63.1.5-.07 1.52-.62 1.84-1.22.32-.6.32-1.11.22-1.22-.1-.1-.23-.16-.48-.29"/></svg>
+              Pedir mi cotización por WhatsApp
+            </button>
+          </div>
+          <p style="color:var(--muted); font-size:.92rem; margin:14px 0 0;">Te respondemos por WhatsApp al número que nos escribas y a tu correo, con la lista de componentes propuesta y el precio cerrado de tu paquete.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= CÓMO COMPRAR + ESTATUS ================= -->
+    <section class="band view" id="como-comprar" data-view="inicio">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Así de simple es apartar la tuya</h2>
+          <p>Sin registro en plataformas ni comisiones de intermediario: tu pedido se confirma directo por WhatsApp y correo.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Elige tu computadora</h3>
+            <p>Revisa los componentes y el precio total. Si ninguna te queda exacta, <a href="#a-tu-presupuesto">dinos tu presupuesto y te cotizamos una personalizada</a>.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Registra tu pedido</h3>
+            <p>Déjanos tu nombre, correo y WhatsApp —y tus datos fiscales si requieres factura— y confírmalo por WhatsApp. El registro va antes del pago, para poder contactarte de inmediato.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Paga el anticipo del 75%</h3>
+            <p>Por transferencia a Santander o Mercado Pago (sin comisión), o con tarjeta por Mercado Pago, incluso a meses. Con ese anticipo compramos tus piezas; mándanos tu comprobante por WhatsApp al <strong>33 2112 1515</strong>.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h3>Recíbela y paga el resto</h3>
+            <p>Te avisamos en cada avance. A la entrega pagas el 25% restante y te la llevas probada, con garantía de armado de 1 año.</p>
+          </div>
+        </div>
+        <div class="status-track" aria-label="Estatus de tu computadora">
+          <div class="status-node"><strong>Pedido confirmado</strong><span>Recibimos tu anticipo y tu comprobante.</span></div>
+          <div class="status-node"><strong>Piezas compradas</strong><span>Compramos tus componentes con proveedores de Guadalajara.</span></div>
+          <div class="status-node"><strong>Armado y pruebas</strong><span>La armamos y la probamos antes de entregarla.</span></div>
+          <div class="status-node"><strong>Lista para entrega</strong><span>Coordinamos la entrega: gratis en Guadalajara, Zapopan y Tonalá.</span></div>
+        </div>
+        <p style="color:var(--muted); margin-top:18px;">Cada cambio de estatus te llega por WhatsApp y a tu correo, para que sepas exactamente en qué va tu computadora sin tener que preguntar.</p>
+        <p style="margin-top:22px;"><button class="btn btn-primary" type="button" data-goto-pedido>Registrar mi pedido y pagar</button></p>
+      </div>
+    </section>
+
+    <!-- ================= PEDIDO ================= -->
+    <section class="band view" id="pedido" data-view="pedido" hidden>
+      <div class="wrap">
+        <button class="back-btn" type="button" data-goto-inicio>← Volver a las computadoras</button>
+        <ol class="flow-steps" aria-label="Pasos de tu compra">
+          <li class="done">1 · Computadora</li>
+          <li class="done">2 · Factura</li>
+          <li class="current">3 · Registro</li>
+          <li>4 · Pago</li>
+        </ol>
+        <div class="section-head">
+          <h2>Registra tu pedido</h2>
+          <p>Llena tus datos y confirma por WhatsApp: tu pedido queda registrado con tu nombre, correo y número de WhatsApp, y por ahí mismo te mandamos el estatus de tu computadora.</p>
+        </div>
+        <form class="order-box" id="order-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Tu nombre</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Nombre y apellido" required />
+            </div>
+            <div class="field">
+              <label for="f-email">Tu correo electrónico</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required />
+            </div>
+            <div class="field">
+              <label for="f-phone">Tu teléfono / WhatsApp</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Ej. 33 1234 5678" required />
+            </div>
+            <div class="field full">
+              <label for="f-street">Calle y número de entrega</label>
+              <input id="f-street" name="street" type="text" autocomplete="street-address" placeholder="Ej. Av. Vallarta 1234" required />
+            </div>
+            <div class="field">
+              <label for="f-colonia">Colonia</label>
+              <input id="f-colonia" name="colonia" type="text" placeholder="Ej. Jardines del Sol" required />
+            </div>
+            <div class="field">
+              <label for="f-city">Ciudad de entrega</label>
+              <select id="f-city" name="city">
+                <option value="">Selecciona tu ciudad…</option>
+                <option value="Guadalajara">Guadalajara</option>
+                <option value="Zapopan">Zapopan</option>
+                <option value="Tonalá">Tonalá</option>
+                <option value="Tlajomulco de Zúñiga">Tlajomulco de Zúñiga</option>
+                <option value="San Pedro Tlaquepaque">San Pedro Tlaquepaque</option>
+                <option value="El Salto">El Salto</option>
+                <option value="Otra">Otra ciudad</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-zip">Código postal de entrega</label>
+              <input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Ej. 45010" required />
+            </div>
+            <div class="field full">
+              <p class="buyer-help">Envío a domicilio <strong>gratis</strong> en Guadalajara, Zapopan y Tonalá. Para otras ciudades, el envío se cotiza en tiempo real con tu código postal y eliges la paquetería en el resumen, antes de pagar.</p>
+            </div>
+            <div class="field">
+              <label for="f-model">Computadora</label>
+              <select id="f-model" name="model"></select>
+            </div>
+            <div class="field">
+              <label for="f-monitor">Monitor opcional (al costo, sin margen)</label>
+              <select id="f-monitor" name="monitor">
+                <option value="no">Sin monitor</option>
+                <option value="si">Sí, agregar el monitor sugerido</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label>Método de pago del anticipo</label>
+              <div class="radio-row">
+                <label class="radio-pill"><input type="radio" name="method" value="Transferencia" checked /><span>Transferencia (sin comisión)</span></label>
+                <label class="radio-pill"><input type="radio" name="method" value="Mercado Pago (tarjeta)" /><span>Tarjeta · Mercado Pago</span></label>
+              </div>
+            </div>
+            <div class="field full">
+              <label>¿Requieres factura?</label>
+              <div class="radio-row" role="radiogroup" aria-label="¿Requieres factura?">
+                <label class="radio-pill"><input type="radio" name="factura" value="no" checked /><span>No necesito factura</span></label>
+                <label class="radio-pill"><input type="radio" name="factura" value="si" /><span>Sí, requiero factura</span></label>
+              </div>
+            </div>
+            <div class="field full factura-fields" id="factura-fields" hidden>
+              <p class="factura-help"><strong>Datos para tu factura (CFDI).</strong> Cópialos tal como aparecen en tu Constancia de Situación Fiscal del SAT: si un dato no coincide, el SAT no permite emitir la factura. Al confirmar tu pedido por WhatsApp, estos datos nos llegan junto con tu pedido.</p>
+              <div class="factura-grid">
+                <div class="field">
+                  <label for="f-rfc">RFC *</label>
+                  <input id="f-rfc" name="rfc" type="text" autocomplete="off" autocapitalize="characters" maxlength="13" placeholder="Ej. XAXX010101000" />
+                </div>
+                <div class="field">
+                  <label for="f-cp">Código postal del domicilio fiscal *</label>
+                  <input id="f-cp" name="cp" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Ej. 45010" />
+                </div>
+                <div class="field full">
+                  <label for="f-razon">Nombre completo o razón social *</label>
+                  <input id="f-razon" name="razon" type="text" class="no-upper" autocomplete="organization" placeholder="Tal como aparece en tu constancia, sin régimen societario (sin S.A. de C.V.)" />
+                </div>
+                <div class="field">
+                  <label for="f-regimen">Régimen fiscal *</label>
+                  <select id="f-regimen" name="regimen">
+                    <option value="">Selecciona tu régimen…</option>
+                    <option value="601 — General de Ley Personas Morales">601 — General de Ley Personas Morales</option>
+                    <option value="603 — Personas Morales con Fines no Lucrativos">603 — Personas Morales con Fines no Lucrativos</option>
+                    <option value="605 — Sueldos y Salarios e Ingresos Asimilados a Salarios">605 — Sueldos y Salarios e Ingresos Asimilados a Salarios</option>
+                    <option value="606 — Arrendamiento">606 — Arrendamiento</option>
+                    <option value="607 — Enajenación o Adquisición de Bienes">607 — Enajenación o Adquisición de Bienes</option>
+                    <option value="608 — Demás ingresos">608 — Demás ingresos</option>
+                    <option value="610 — Residentes en el Extranjero sin Establecimiento Permanente en México">610 — Residentes en el Extranjero sin Establecimiento Permanente en México</option>
+                    <option value="611 — Ingresos por Dividendos (socios y accionistas)">611 — Ingresos por Dividendos (socios y accionistas)</option>
+                    <option value="612 — Personas Físicas con Actividades Empresariales y Profesionales">612 — Personas Físicas con Actividades Empresariales y Profesionales</option>
+                    <option value="614 — Ingresos por intereses">614 — Ingresos por intereses</option>
+                    <option value="615 — Régimen de los ingresos por obtención de premios">615 — Régimen de los ingresos por obtención de premios</option>
+                    <option value="616 — Sin obligaciones fiscales">616 — Sin obligaciones fiscales</option>
+                    <option value="620 — Sociedades Cooperativas de Producción que optan por diferir sus ingresos">620 — Sociedades Cooperativas de Producción que optan por diferir sus ingresos</option>
+                    <option value="621 — Incorporación Fiscal">621 — Incorporación Fiscal</option>
+                    <option value="622 — Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras">622 — Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras</option>
+                    <option value="623 — Opcional para Grupos de Sociedades">623 — Opcional para Grupos de Sociedades</option>
+                    <option value="624 — Coordinados">624 — Coordinados</option>
+                    <option value="625 — Actividades Empresariales con ingresos a través de Plataformas Tecnológicas">625 — Actividades Empresariales con ingresos a través de Plataformas Tecnológicas</option>
+                    <option value="626 — Régimen Simplificado de Confianza (RESICO)">626 — Régimen Simplificado de Confianza (RESICO)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-uso">Uso del CFDI *</label>
+                  <select id="f-uso" name="uso">
+                    <option value="I04 — Equipo de cómputo y accesorios" selected>I04 — Equipo de cómputo y accesorios</option>
+                    <option value="G01 — Adquisición de mercancías">G01 — Adquisición de mercancías</option>
+                    <option value="G03 — Gastos en general">G03 — Gastos en general</option>
+                    <option value="I01 — Construcciones">I01 — Construcciones</option>
+                    <option value="I02 — Mobiliario y equipo de oficina por inversiones">I02 — Mobiliario y equipo de oficina por inversiones</option>
+                    <option value="I03 — Equipo de transporte">I03 — Equipo de transporte</option>
+                    <option value="I05 — Dados, troqueles, moldes, matrices y herramental">I05 — Dados, troqueles, moldes, matrices y herramental</option>
+                    <option value="I06 — Comunicaciones telefónicas">I06 — Comunicaciones telefónicas</option>
+                    <option value="I07 — Comunicaciones satelitales">I07 — Comunicaciones satelitales</option>
+                    <option value="I08 — Otra maquinaria y equipo">I08 — Otra maquinaria y equipo</option>
+                    <option value="S01 — Sin efectos fiscales">S01 — Sin efectos fiscales</option>
+                    <option value="CP01 — Pagos">CP01 — Pagos</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="f-email-factura">Correo para enviarte la factura *</label>
+                  <input id="f-email-factura" name="emailfactura" type="email" class="no-upper" autocomplete="email" placeholder="A este correo te llegará el PDF y el XML de tu factura" />
+                </div>
+              </div>
+              <p class="factura-note">Si tienes a la mano tu Constancia de Situación Fiscal, también puedes adjuntarla en el mismo WhatsApp al confirmar tu pedido: con eso verificamos tus datos antes de facturar.</p>
+            </div>
+            <div class="field full">
+              <label for="f-notes">¿Algo más que debamos saber? (opcional)</label>
+              <textarea id="f-notes" name="notes" placeholder="Ej. la necesito para la prepa de mi hijo, zona de entrega, una mejora que quieres cotizar…"></textarea>
+            </div>
+            <div class="field full">
+              <p class="order-summary" id="order-summary"></p>
+            </div>
+            <div class="field full">
+              <div class="ship-options" id="ship-options" hidden></div>
+            </div>
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div class="form-actions">
+            <button class="btn btn-wa" type="submit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.84-.21-.42-.43-.36-.59-.37h-.5c-.17 0-.45.06-.68.31-.23.25-.88.86-.88 2.13 0 1.27.93 2.5 1.06 2.67.13.17 1.83 2.79 4.43 3.91.62.27 1.1.43 1.48.55.62.2 1.19.17 1.63.1.5-.07 1.52-.62 1.84-1.22.32-.6.32-1.11.22-1.22-.1-.1-.23-.16-.48-.29"/></svg>
+              Confirmar pedido por WhatsApp
+            </button>
+          </div>
+          <p style="color:var(--muted); font-size:.92rem; margin:12px 0 0;">En cuanto confirmes tu registro por WhatsApp se desbloquea el paso 4, aquí abajo: los datos para transferir y la liga de Mercado Pago para pagar tu anticipo.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= PAGO ================= -->
+    <section id="pago" class="view" data-view="pedido" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Paga el anticipo como prefieras</h2>
+          <p>El anticipo es el 75% del precio y cubre la compra de tus piezas. El 25% restante se paga a la entrega, ya con tu computadora en las manos.</p>
+        </div>
+        <p class="pay-unlocked" id="pay-unlocked" hidden>✓ Tu registro ya quedó enviado por WhatsApp. Ahora sí: paga tu anticipo por transferencia o con tarjeta, y mándanos tu comprobante por el mismo WhatsApp.</p>
+        <div class="pay-grid">
+          <div class="pay-card">
+            <h3>Transferencia — sin comisión</h3>
+            <p>Transfiere el anticipo a cualquiera de estas dos cuentas:</p>
+            <p class="pay-lock-note" data-lock-note>Primero completa el paso 3 (tu registro): en cuanto lo confirmes por WhatsApp, aquí aparecen los números de cuenta para transferir tu anticipo.</p>
+            <div data-transfer-data hidden>
+            <div class="acct">
+              <span>Santander · Tarjeta</span>
+              <div class="numrow">
+                <code>5547 1820 0430 5053</code>
+                <button class="copy-btn" type="button" data-copy="5547182004305053">Copiar</button>
+              </div>
+            </div>
+            <div class="acct">
+              <span>Mercado Pago · CLABE</span>
+              <div class="numrow">
+                <code>7229 6901 0532 2970 20</code>
+                <button class="copy-btn" type="button" data-copy="722969010532297020">Copiar</button>
+              </div>
+            </div>
+            <p class="holder">A nombre de <strong>Francisco Alcaraz Salazar</strong>.</p>
+            </div>
+            <div class="pay-note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-strong)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Al pagar directo por transferencia no hay comisión de plataforma: el precio que ves es el precio que pagas.</span>
+            </div>
+          </div>
+          <div class="pay-card">
+            <h3>Tarjeta con Mercado Pago</h3>
+            <p>Si prefieres tarjeta de crédito o débito, paga el anticipo de cada modelo con su liga segura de Mercado Pago — también a meses, hasta en 24 mensualidades (los intereses los cobra tu banco/Mercado Pago).</p>
+            <div class="field" style="margin-bottom:14px;">
+              <label for="mp-model">Elige tu modelo</label>
+              <select id="mp-model"></select>
+            </div>
+            <div class="field" style="margin-bottom:14px;">
+              <label>¿Con monitor sugerido?</label>
+              <div class="radio-row">
+                <label class="radio-pill"><input type="radio" name="mpmon" value="no" checked /><span>Sin monitor</span></label>
+                <label class="radio-pill"><input type="radio" name="mpmon" value="si" /><span>Con monitor sugerido</span></label>
+              </div>
+            </div>
+            <p class="pay-lock-note" data-lock-note>Primero completa el paso 3 (tu registro): en cuanto lo confirmes por WhatsApp, esta liga se activa con el anticipo exacto de tu modelo.</p>
+            <p class="order-summary" id="mp-summary" style="margin-bottom:16px;"></p>
+            <a class="btn btn-primary" id="mp-pay" href="#" target="_blank" rel="noopener" style="width:100%;">Pagar anticipo con Mercado Pago</a>
+            <p style="color:var(--muted); font-size:.9rem; margin:12px 0 0;">Cada modelo tiene su propia liga: sin monitor pagas el anticipo de la PC, y con monitor pagas el anticipo de la PC más el monitor completo. Si prefieres, cualquiera de los dos anticipos también se puede pagar por transferencia, sin comisión.</p>
+            <div class="pay-note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-strong)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>El pago se procesa en la página oficial de Mercado Pago. Después mándanos tu comprobante por WhatsApp para registrar tu pedido.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="preguntas" class="view" data-view="inicio">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Por qué piden un anticipo del 75%?</summary>
+            <p>Porque cada computadora se arma por pedido: con tu anticipo compramos tus piezas nuevas en Guadalajara. Sin anticipo no se compran las piezas. El 25% restante lo pagas a la entrega, cuando ya tienes tu equipo.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto tarda mi computadora?</summary>
+            <p>Esencial, Preparatoria, Oficina, Gamer Arena y Arquitectura Estudio: de 3 a 5 días hábiles desde que recibimos tu anticipo. Gamer Pro y Arquitectura Pro: de 5 a 7 días hábiles. En cada avance te avisamos por WhatsApp y correo.</p>
+          </details>
+          <details>
+            <summary>¿Qué garantía tienen?</summary>
+            <p>Garantía de armado de 1 año, además de la garantía del fabricante en cada pieza. Las configuraciones Esencial, Preparatoria y Oficina incluyen Office por 1 año.</p>
+          </details>
+          <details>
+            <summary>¿Incluyen monitor?</summary>
+            <p>No, el precio es del gabinete completo con teclado y mouse. Cada modelo sugiere un monitor opcional que se cobra al costo, sin margen, y se paga al 100% junto con el anticipo: en la página de cada computadora puedes agregarlo y pagar el anticipo con monitor por transferencia o con su liga de Mercado Pago.</p>
+          </details>
+          <details>
+            <summary>¿Me pueden facturar mi compra?</summary>
+            <p>Sí. En la página de cada computadora, junto a los botones de pago, marca «Sí, requiero factura» y ahí mismo —antes de pagar— se abre el formulario para capturar tus datos fiscales tal como aparecen en tu Constancia de Situación Fiscal: RFC, nombre completo o razón social, régimen fiscal, código postal de tu domicilio fiscal y uso del CFDI, además del correo a donde quieres que te llegue. No tienes que esperar a regresar de Mercado Pago: tus datos quedan registrados con tu pedido antes del pago y nos llegan por WhatsApp, y también puedes adjuntar tu constancia en el mismo mensaje para verificarlos antes de facturar.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pagar a meses?</summary>
+            <p>Sí: el anticipo se puede pagar con tarjeta por Mercado Pago hasta en 24 mensualidades. Los intereses los cobra Mercado Pago/tu banco, no nosotros.</p>
+          </details>
+          <details>
+            <summary>¿Y si necesito algo diferente?</summary>
+            <p>Armamos a tu medida: más memoria, otro disco, otra tarjeta de video o un presupuesto distinto. <a href="#a-tu-presupuesto">Deja tu presupuesto en el formulario de paquete personalizado</a> y te proponemos la mejor combinación para tu dinero, sin compromiso. También puedes escribirnos por WhatsApp al 33 2112 1515.</p>
+          </details>
+          <details>
+            <summary>¿Dónde entregan?</summary>
+            <p>El envío a domicilio es gratis en Guadalajara, Zapopan y Tonalá. Para otras ciudades, el costo de envío se cotiza con tu código postal y lo ves en el resumen de tu pedido antes de pagar. Al registrar tu pedido déjanos tu dirección completa (calle y número, colonia, ciudad y código postal) para coordinar la entrega.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap foot-grid">
+        <div>
+          <strong>Nova PC Guadalajara</strong><br />
+          Computadoras de escritorio armadas por pedido con piezas nuevas.<br />
+          Guadalajara y Zapopan, Jalisco.
+        </div>
+        <div>
+          Pedidos, comprobantes y estatus:<br />
+          WhatsApp <a href="https://wa.me/523321121515" target="_blank" rel="noopener"><strong>33 2112 1515</strong></a><br />
+          Atención personal de Francisco Alcaraz Salazar.
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/523321121515?text=Hola%2C%20quiero%20informes%20de%20una%20computadora%20armada" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.84-.21-.42-.43-.36-.59-.37h-.5c-.17 0-.45.06-.68.31-.23.25-.88.86-.88 2.13 0 1.27.93 2.5 1.06 2.67.13.17 1.83 2.79 4.43 3.91.62.27 1.1.43 1.48.55.62.2 1.19.17 1.63.1.5-.07 1.52-.62 1.84-1.22.32-.6.32-1.11.22-1.22-.1-.1-.23-.16-.48-.29"/></svg>
+    </a>
+
+    <script>
+      var WA_NUMBER = "523321121515";
+      var money = function (n) { return "$" + n.toLocaleString("es-MX"); };
+
+      var MODELS = [
+        {
+          id: "esencial", name: "Esencial", tag: "Escuela y casa", cats: ["escuela", "trabajo"],
+          img: "assets/esencial-foto.jpg", alt: "Computadora Esencial en un escritorio de casa",
+          use: "Para internet, películas, tareas y Office. La más económica que sí funciona bien, y se puede mejorar después.",
+          price: 7900, deposit: 5925, rest: 1975, days: "3 a 5 días hábiles",
+          mp: "https://mpago.la/2NL8evs", mpMonitor: "https://mpago.la/1TBatF8", office: true,
+          highlights: ["AMD Athlon 3000G · gráficos Radeon Vega 3", "8 GB de RAM DDR4", "SSD de 240 GB", "WiFi incluido · teclado y mouse incluidos"],
+          specs: [
+            ["Procesador", "AMD Athlon 3000G, 2 núcleos, gráficos Radeon Vega 3, con disipador"],
+            ["Tarjeta madre", "Gigabyte A520M K V2, AM4, DDR4"],
+            ["Memoria RAM", "ADATA Premier 8 GB DDR4 3200 MHz"],
+            ["Almacenamiento", "SSD Stylos 240 GB SATA III"],
+            ["WiFi", "Tarjeta interna TP-Link Archer T4E AC1200"],
+            ["Gabinete", "Acteck Fusion II RGB con fuente de 500 W incluida"],
+            ["Teclado y mouse", "Acteck MK235 alámbrico USB"]
+          ],
+          monitor: { name: "Acteck SP245 24.5\" Full HD IPS 75 Hz", price: 1399 },
+          extra: "Mejora futura: otro módulo de 8 GB de RAM o un Ryzen 3 3200G en la misma placa."
+        },
+        {
+          id: "preparatoria", name: "Preparatoria", tag: "Escuela", cats: ["escuela"],
+          img: "assets/preparatoria-foto.jpg", alt: "Computadora Preparatoria lista para tareas y clases en línea",
+          use: "Perfecta para la prepa y la universidad: tareas, clases en línea, videollamadas y juegos ligeros como Minecraft y Roblox.",
+          price: 12500, deposit: 9375, rest: 3125, days: "3 a 5 días hábiles",
+          mp: "https://mpago.la/1gVnc4W", mpMonitor: "https://mpago.la/2GVJHst", office: true,
+          highlights: ["AMD Ryzen 3 3200G · 4 núcleos", "16 GB de RAM DDR4 en doble canal", "SSD NVMe rápido de 500 GB", "WiFi incluido · teclado y mouse incluidos"],
+          specs: [
+            ["Procesador", "AMD Ryzen 3 3200G, 4 núcleos, gráficos Radeon Vega 8, con disipador"],
+            ["Tarjeta madre", "ASUS PRIME A520M-K, AM4, DDR4"],
+            ["Memoria RAM", "2 × XPG Spectrix D35G 8 GB DDR4 3200 MHz (16 GB, doble canal)"],
+            ["Almacenamiento", "SSD Kingston NV3 500 GB NVMe Gen4"],
+            ["WiFi", "Tarjeta interna TP-Link Archer T4E AC1200"],
+            ["Gabinete", "Acteck Fusion II RGB con fuente de 500 W incluida"],
+            ["Teclado y mouse", "Acteck MK235 alámbrico USB"]
+          ],
+          monitor: { name: "Acteck SP245 24.5\" Full HD IPS 75 Hz", price: 1399 },
+          extra: "Mejora futura: un Ryzen 5 5600GT en la misma placa, sin cambiar nada más."
+        },
+        {
+          id: "oficina", name: "Oficina", tag: "Trabajo", cats: ["trabajo"],
+          img: "assets/oficina-foto.jpg", alt: "Computadora de Oficina en un espacio de trabajo",
+          use: "Para trabajar todo el día sin que se trabe: 6 núcleos para tener todo abierto a la vez, con disco rápido y WiFi.",
+          price: 14700, deposit: 11025, rest: 3675, days: "3 a 5 días hábiles",
+          mp: "https://mpago.la/2auQsQo", mpMonitor: "https://mpago.la/1QXAcar", office: true,
+          highlights: ["AMD Ryzen 5 5600GT · 6 núcleos", "16 GB de RAM DDR4", "SSD NVMe rápido de 500 GB", "WiFi incluido · teclado y mouse incluidos"],
+          specs: [
+            ["Procesador", "AMD Ryzen 5 5600GT, 6 núcleos, gráficos Radeon, con disipador"],
+            ["Tarjeta madre", "ASUS PRIME A520M-K, AM4, DDR4"],
+            ["Memoria RAM", "ADATA 16 GB DDR4 3200 MHz"],
+            ["Almacenamiento", "SSD Kingston NV3 500 GB NVMe Gen4"],
+            ["WiFi", "Tarjeta interna TP-Link Archer T4E AC1200"],
+            ["Gabinete", "Acteck Fusion II RGB con fuente de 500 W incluida"],
+            ["Teclado y mouse", "Acteck MK235 alámbrico USB"]
+          ],
+          monitor: { name: "Balam Rush Nebula 27\" Full HD IPS 100 Hz", price: 2393 },
+          extra: "Ideal para negocios, consultorios y home office con muchas ventanas y programas abiertos."
+        },
+        {
+          id: "gamer-arena", name: "Gamer Arena", tag: "Juegos 1080p", cats: ["juegos"],
+          img: "assets/gamer-arena-foto.jpg", alt: "Computadora Gamer Arena con tarjeta de video RTX 5050",
+          use: "Corre Fortnite, Valorant, League of Legends y GTA V en 1080p. La entrada ideal al gaming con tarjeta de video dedicada.",
+          price: 27500, deposit: 20625, rest: 6875, days: "3 a 5 días hábiles",
+          mp: "https://mpago.la/1c7EZPa", mpMonitor: "https://mpago.la/2ecAfjK", office: false,
+          highlights: ["Tarjeta de video RTX 5050 de 8 GB", "AMD Ryzen 5 5600GT · 6 núcleos", "16 GB de RAM DDR4 en doble canal", "SSD NVMe de 500 GB · WiFi incluido"],
+          specs: [
+            ["Procesador", "AMD Ryzen 5 5600GT, 6 núcleos, gráficos Radeon, con disipador"],
+            ["Tarjeta madre", "ASUS PRIME B550M-A AC, AM4, DDR4, WiFi incluido"],
+            ["Memoria RAM", "2 × XPG Spectrix D35G 8 GB DDR4 3200 MHz (16 GB, doble canal)"],
+            ["Almacenamiento", "SSD Kingston NV3 500 GB NVMe Gen4"],
+            ["Tarjeta de video", "MSI GeForce RTX 5050 8G Gaming OC, 8 GB GDDR6"],
+            ["Fuente de poder", "Balam Rush 550 W, 80+ Bronze"],
+            ["Gabinete", "Acteck Rex Pro, Micro-ATX"],
+            ["Teclado y mouse", "Acteck MK235 alámbrico USB"]
+          ],
+          monitor: { name: "Balam Rush Hyper Nova 27\" Full HD IPS 200 Hz", price: 3286 },
+          extra: "Mejoras al apartar: RTX 5060 → $31,000 · SSD de 1 TB → $29,400."
+        },
+        {
+          id: "arq-estudio", name: "Arquitectura Estudio", tag: "Arquitectura", cats: ["arquitectura"],
+          img: "assets/arquitectura-estudio-foto.jpg", alt: "Computadora Arquitectura Estudio para AutoCAD y SketchUp",
+          use: "Para AutoCAD, SketchUp y Revit en proyectos medianos y renders básicos, con la memoria que la arquitectura exige.",
+          price: 31400, deposit: 23550, rest: 7850, days: "3 a 5 días hábiles",
+          mp: "https://mpago.la/11U2wCX", mpMonitor: "https://mpago.la/2YRWgHm", office: false,
+          highlights: ["RTX 5050 con CUDA para render", "32 GB de RAM DDR4", "AMD Ryzen 5 5600GT · 6 núcleos", "SSD NVMe de 500 GB · WiFi incluido"],
+          specs: [
+            ["Procesador", "AMD Ryzen 5 5600GT, 6 núcleos, gráficos Radeon, con disipador"],
+            ["Tarjeta madre", "ASUS PRIME B550M-A AC, AM4, DDR4, WiFi incluido"],
+            ["Memoria RAM", "2 × ADATA 16 GB DDR4 3200 MHz (32 GB)"],
+            ["Almacenamiento", "SSD Kingston NV3 500 GB NVMe Gen4"],
+            ["Tarjeta de video", "MSI GeForce RTX 5050 8G Gaming OC, 8 GB GDDR6 (CUDA)"],
+            ["Fuente de poder", "Balam Rush 550 W, 80+ Bronze"],
+            ["Gabinete", "Acteck Rex Pro, Micro-ATX"],
+            ["Teclado y mouse", "Acteck MK235 alámbrico USB"]
+          ],
+          monitor: { name: "Balam Rush Nebula 27\" Full HD IPS 100 Hz", price: 2393 },
+          extra: "Mejora al apartar: SSD de 1 TB → $33,300. Los 32 GB son lo que más se nota en Revit y renders."
+        },
+        {
+          id: "gamer-pro", name: "Gamer Pro", tag: "Juegos y streaming", pro: true, cats: ["juegos"],
+          img: "assets/gamer-pro-foto.jpg", alt: "Computadora Gamer Pro con RTX 5060 Ti y plataforma AM5",
+          use: "Juegos en alta calidad y streaming sin esfuerzo, en plataforma AM5 con DDR5: lista para crecer por años.",
+          price: 56200, deposit: 42150, rest: 14050, days: "5 a 7 días hábiles",
+          mp: "https://mpago.la/2er7qsK", mpMonitor: "https://mpago.la/1zX3pL4", office: false,
+          highlights: ["RTX 5060 Ti de 16 GB GDDR7", "AMD Ryzen 5 9600X · AM5", "32 GB de RAM DDR5 5600", "SSD NVMe de 1 TB · WiFi 6E"],
+          specs: [
+            ["Procesador", "AMD Ryzen 5 9600X, 6 núcleos / 12 hilos, AM5"],
+            ["Disipador", "Cooler Master Hyper 212 3DHP Black ARGB"],
+            ["Tarjeta madre", "Gigabyte B850M Gaming X WiFi 6E, AM5, DDR5"],
+            ["Memoria RAM", "2 × XPG Lancer Blade 16 GB DDR5 5600 MHz (32 GB, doble canal)"],
+            ["Almacenamiento", "SSD Kingston NV3 1 TB NVMe Gen4"],
+            ["Tarjeta de video", "ASUS Prime RTX 5060 Ti 16 GB GDDR7"],
+            ["Fuente de poder", "XPG Pylon 750 W, 80+ Bronze"],
+            ["Gabinete", "XPG Valor Air Nano, Micro-ATX"]
+          ],
+          monitor: { name: "Balam Rush Hyper Nova 27\" Full HD IPS 200 Hz", price: 3286 },
+          extra: "Opción con RTX 5070: $61,800 (anticipo $46,350). Pregunta por WhatsApp."
+        },
+        {
+          id: "arq-pro", name: "Arquitectura Pro", tag: "Arquitectura Pro", pro: true, cats: ["arquitectura"],
+          img: "assets/arquitectura-pro-foto.jpg", alt: "Computadora Arquitectura Pro para renders pesados y modelado 3D",
+          use: "Para Revit, renders pesados y modelado 3D sin esperas: 8 núcleos, 16 GB de video y 2 TB de disco.",
+          price: 63800, deposit: 47850, rest: 15950, days: "5 a 7 días hábiles",
+          mp: "https://mpago.la/1tZ6zML", mpMonitor: "https://mpago.la/2xSndGD", office: false,
+          highlights: ["AMD Ryzen 7 9700X · 8 núcleos / 16 hilos", "RTX 5060 Ti de 16 GB GDDR7", "32 GB de RAM DDR5 5600", "SSD NVMe de 2 TB · WiFi 6E"],
+          specs: [
+            ["Procesador", "AMD Ryzen 7 9700X, 8 núcleos / 16 hilos, AM5"],
+            ["Disipador", "Cooler Master Hyper 212 3DHP Black ARGB"],
+            ["Tarjeta madre", "Gigabyte B850M Gaming X WiFi 6E, AM5, DDR5"],
+            ["Memoria RAM", "2 × XPG Lancer Blade 16 GB DDR5 5600 MHz (32 GB, doble canal)"],
+            ["Almacenamiento", "SSD Kingston NV3 2 TB NVMe Gen4"],
+            ["Tarjeta de video", "ASUS Prime RTX 5060 Ti 16 GB GDDR7"],
+            ["Fuente de poder", "XPG Pylon 750 W, 80+ Bronze"],
+            ["Gabinete", "NZXT H3 Flow blanco, Micro-ATX"]
+          ],
+          monitor: { name: "XPG RIFT 27\" QHD Fast IPS 180 Hz", price: 3399 },
+          extra: "La configuración más completa del catálogo, para despachos y estudios de arquitectura."
+        }
+      ];
+
+      var checkSvg = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+      function waLink(text) {
+        return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+      }
+
+      function cardWaText(m, withMonitor, withFactura) {
+        var text;
+        if (!withMonitor) {
+          text = "Hola, me interesa la computadora " + m.name + " de " + money(m.price) +
+            ". Quiero apartarla con el anticipo de " + money(m.deposit) + ". ¿Me confirmas los datos?";
+        } else {
+          text = "Hola, me interesa la computadora " + m.name + " de " + money(m.price) +
+            " con su monitor sugerido (" + m.monitor.name + ", " + money(m.monitor.price) + " al costo). " +
+            "Total: " + money(m.price + m.monitor.price) + ". Quiero apartarla: anticipo de " +
+            money(m.deposit + m.monitor.price) + " (75% de la PC + el monitor completo) y " + money(m.rest) +
+            " a la entrega. ¿Me confirmas los datos?";
+        }
+        if (withFactura) {
+          text += " Requiero factura: al registrar mi pedido te comparto mis datos fiscales (RFC, razón social, régimen, código postal y correo).";
+        }
+        return text;
+      }
+
+      function renderCards() {
+        var html = "";
+        MODELS.forEach(function (m) {
+          var hl = m.highlights.slice(0, 2).map(function (h) { return "<li>" + checkSvg + "<span>" + h + "</span></li>"; }).join("");
+          html += '<article class="card" data-cats="' + m.cats.join(" ") + '">' +
+            '<div class="card-photo"><img src="' + m.img + '" alt="' + m.alt + '" loading="lazy" />' +
+            '<span class="tag' + (m.pro ? " pro" : "") + '">' + m.tag + "</span></div>" +
+            '<div class="card-body">' +
+              "<h3>" + m.name + "</h3>" +
+              '<p class="card-use">' + m.use + "</p>" +
+              '<div class="price-line"><span class="price">' + money(m.price) + '</span><span class="price-note">precio total · piezas nuevas</span></div>' +
+              '<div class="split"><div><span>Anticipo 75%</span><strong>' + money(m.deposit) + '</strong></div>' +
+              '<div><span>A la entrega 25%</span><strong>' + money(m.rest) + "</strong></div></div>" +
+              '<ul class="highlights">' + hl + "</ul>" +
+              '<div class="card-actions">' +
+                '<button class="btn btn-primary" type="button" data-open="' + m.id + '">Ver detalles y apartar</button>' +
+              "</div>" +
+            "</div></article>";
+        });
+        document.getElementById("cards").innerHTML = html;
+        document.querySelectorAll("[data-open]").forEach(function (b) {
+          b.addEventListener("click", function () { location.hash = "#/pc/" + b.getAttribute("data-open"); });
+        });
+      }
+
+      var monitorSvg = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>';
+      var clockSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+
+      function renderDetail(id) {
+        var idx = 0;
+        MODELS.forEach(function (mm, i) { if (mm.id === id) idx = i; });
+        var m = MODELS[idx];
+        var prev = MODELS[(idx + MODELS.length - 1) % MODELS.length];
+        var next = MODELS[(idx + 1) % MODELS.length];
+        var specs = m.specs.map(function (s) { return "<li><strong>" + s[0] + ":</strong> " + s[1] + "</li>"; }).join("");
+        var hl = m.highlights.map(function (h) { return "<li>" + checkSvg + "<span>" + h + "</span></li>"; }).join("");
+        var box = document.getElementById("detail-content");
+        box.innerHTML =
+          '<button class="back-btn" type="button" data-back>← Volver a las 7 computadoras</button>' +
+          '<ol class="flow-steps" aria-label="Pasos de tu compra">' +
+            '<li class="current">1 · Tu computadora</li>' +
+            '<li>2 · Factura</li>' +
+            '<li>3 · Registro</li>' +
+            '<li>4 · Pago</li>' +
+          '</ol>' +
+          '<div class="detail-grid">' +
+            '<div class="detail-photo"><img src="' + m.img + '" alt="' + m.alt + '" /></div>' +
+            '<div class="detail-info">' +
+              '<span class="tag-static">' + m.tag + "</span>" +
+              "<h2>" + m.name + "</h2>" +
+              '<p class="card-use">' + m.use + "</p>" +
+              '<div class="price-line"><span class="price">' + money(m.price) + '</span><span class="price-note">precio total · piezas nuevas</span></div>' +
+              '<div class="monitor-opt">' +
+                '<button class="monitor-toggle" type="button" aria-pressed="false" data-dmonitor>' +
+                  monitorSvg +
+                  '<span class="mon-text"><strong class="mon-title">Agregar monitor sugerido</strong><small>' + m.monitor.name + ' · al costo, sin margen</small></span>' +
+                  '<span class="mon-price">+ ' + money(m.monitor.price) + '</span>' +
+                '</button>' +
+                '<p class="card-total" hidden>Total con monitor: <strong>' + money(m.price + m.monitor.price) + '</strong><br />' +
+                '<span>PC ' + money(m.price) + ' + monitor ' + money(m.monitor.price) + '. El monitor se paga completo junto con el anticipo.</span></p>' +
+              '</div>' +
+              '<div class="split"><div><span class="dep-label">Anticipo 75%</span><strong class="dep-amount">' + money(m.deposit) + '</strong></div>' +
+              '<div><span>A la entrega 25%</span><strong>' + money(m.rest) + "</strong></div></div>" +
+              '<div class="factura-opt">' +
+                '<span class="fq-label">¿Requieres factura?</span>' +
+                '<div class="radio-row" role="radiogroup" aria-label="¿Requieres factura?">' +
+                  '<label class="radio-pill"><input type="radio" name="dfactura" value="no" checked /><span>No necesito factura</span></label>' +
+                  '<label class="radio-pill"><input type="radio" name="dfactura" value="si" /><span>Sí, requiero factura</span></label>' +
+                '</div>' +
+                '<div class="factura-fields factura-fields--detail" data-dfactura-fields hidden>' +
+                  '<p class="factura-help"><strong>Captura tus datos fiscales aquí mismo, antes de pagar.</strong> Cópialos tal como aparecen en tu Constancia de Situación Fiscal del SAT: si un dato no coincide, el SAT no permite emitir la factura. No tienes que esperar a regresar de Mercado Pago: al capturar quedan guardados en tu pedido y nos llegan por WhatsApp.</p>' +
+                  '<div class="factura-grid">' +
+                    '<div class="field"><label for="d-rfc">RFC *</label><input id="d-rfc" type="text" autocomplete="off" autocapitalize="characters" maxlength="13" placeholder="Ej. XAXX010101000" /></div>' +
+                    '<div class="field"><label for="d-cp">Código postal del domicilio fiscal *</label><input id="d-cp" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Ej. 45010" /></div>' +
+                    '<div class="field full"><label for="d-razon">Nombre completo o razón social *</label><input id="d-razon" type="text" class="no-upper" autocomplete="organization" placeholder="Tal como aparece en tu constancia, sin régimen societario (sin S.A. de C.V.)" /></div>' +
+                    '<div class="field"><label for="d-regimen">Régimen fiscal *</label><select id="d-regimen"></select></div>' +
+                    '<div class="field"><label for="d-uso">Uso del CFDI *</label><select id="d-uso"></select></div>' +
+                    '<div class="field full"><label for="d-email-factura">Correo para enviarte la factura *</label><input id="d-email-factura" type="email" class="no-upper" autocomplete="email" placeholder="A este correo te llegará el PDF y el XML de tu factura" /></div>' +
+                  '</div>' +
+                  '<p class="form-error" data-dfactura-error role="alert"></p>' +
+                  '<div class="form-actions"><button class="btn btn-wa" type="button" data-send-factura>Registrar mi pedido y enviar mis datos por WhatsApp</button></div>' +
+                  '<p class="factura-note">También puedes pagar primero el anticipo con los botones de abajo y mandar tu comprobante por el mismo WhatsApp: tus datos fiscales ya van capturados en el registro de tu pedido.</p>' +
+                '</div>' +
+              '</div>' +
+              '<ul class="highlights">' + hl + "</ul>" +
+              '<p class="meta-line">' + clockSvg + " Entrega en " + m.days + " · Garantía de armado 1 año" + (m.office ? " · Office 1 año incluido" : "") + "</p>" +
+              '<div class="buyer-opt" data-buyer>' +
+                '<span class="fq-label">Tus datos, antes de pagar</span>' +
+                '<p class="buyer-help">Déjanos tu nombre, correo, número de WhatsApp y tu dirección de entrega completa: con eso registramos tu pedido y te contactamos de inmediato para confirmar y avisarte de cada avance. El envío a domicilio es gratis en Guadalajara, Zapopan y Tonalá; en otras ciudades se cotiza con tu código postal y lo ves en el resumen antes de pagar. Sin estos datos no puedes pasar al pago.</p>' +
+                '<div class="buyer-fields">' +
+                  '<div class="field"><label for="d-name">Tu nombre *</label><input id="d-name" type="text" autocomplete="name" placeholder="Nombre y apellido" /></div>' +
+                  '<div class="field"><label for="d-email">Tu correo electrónico *</label><input id="d-email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" /></div>' +
+                  '<div class="field"><label for="d-phone">Tu teléfono / WhatsApp *</label><input id="d-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Ej. 33 1234 5678" /></div>' +
+                  '<div class="field"><label for="d-street">Calle y número de entrega *</label><input id="d-street" type="text" autocomplete="street-address" placeholder="Ej. Av. Vallarta 1234" /></div>' +
+                  '<div class="field"><label for="d-colonia">Colonia *</label><input id="d-colonia" type="text" placeholder="Ej. Jardines del Sol" /></div>' +
+                  '<div class="field"><label for="d-city">Ciudad de entrega *</label><select id="d-city"></select></div>' +
+                  '<div class="field"><label for="d-zip">Código postal de entrega *</label><input id="d-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Ej. 45010" /></div>' +
+                '</div>' +
+                '<p class="form-error" data-reg-error role="alert"></p>' +
+              '</div>' +
+              '<div class="card-actions">' +
+                '<button class="btn btn-primary" type="button" data-continue>Continuar: registrar mi pedido →</button>' +
+                '<a class="btn btn-outline-wa" data-wa href="' + waLink(cardWaText(m, false, false)) + '" target="_blank" rel="noopener">Apartar por WhatsApp</a>' +
+                '<p class="flow-note">El pago es el último paso: primero registras tu pedido (paso 3) y al final, ya con tu registro confirmado, pagas el anticipo por Mercado Pago o transferencia (paso 4).</p>' +
+              "</div>" +
+            "</div>" +
+          "</div>" +
+          '<div class="detail-specs"><h3>Todos los componentes</h3><ul>' + specs +
+            "<li><strong>Monitor opcional (al costo):</strong> " + m.monitor.name + " · +" + money(m.monitor.price) + ", pagado junto con el anticipo</li>" +
+            "<li><strong>Nota:</strong> " + m.extra + "</li></ul></div>" +
+          '<p class="detail-alt">¿Ninguna te queda exacta? <a href="#a-tu-presupuesto">Dinos tu presupuesto y te armamos una personalizada</a>.</p>' +
+          '<nav class="detail-nav" aria-label="Otras computadoras">' +
+            '<button class="btn btn-ghost" type="button" data-nav="' + prev.id + '">← ' + prev.name + "</button>" +
+            '<button class="btn btn-ghost" type="button" data-nav="' + next.id + '">' + next.name + " →</button>" +
+          "</nav>";
+        box.setAttribute("data-monitor-on", "0");
+        var monOn = false;
+        var factOn = false;
+        function fiscalBlock(d) {
+          return "DATOS PARA MI FACTURA (CFDI):\n" +
+            "• RFC: " + d.rfc + "\n" +
+            "• Nombre / razón social: " + d.razon + "\n" +
+            "• Régimen fiscal: " + d.regimen + "\n" +
+            "• Código postal (domicilio fiscal): " + d.cp + "\n" +
+            "• Uso del CFDI: " + d.uso + "\n" +
+            "• Correo para la factura: " + d.email;
+        }
+        function refreshWa() {
+          var text = cardWaText(m, monOn, factOn);
+          var extra = "";
+          if (!validateBuyer()) {
+            var b = buyerData();
+            var dShip = shippingFor(b.city, b.zip, m.id, monOn);
+            extra += "\n\nMis datos:\n• Nombre: " + b.name + "\n• Correo: " + b.email + "\n• Teléfono / WhatsApp: " + b.phone +
+              "\n• Dirección de entrega: " + b.street + ", Col. " + b.colonia + ", " + b.city + ", C.P. " + b.zip +
+              "\n• Envío a domicilio: " + shippingWaText(dShip);
+            if (!dShip.free && dShip.amount !== null) extra += "\n" + restWaLine(m, dShip);
+          }
+          if (factOn && !validateDetailFiscal()) {
+            text = cardWaText(m, monOn, false) + "\nRequiero factura.";
+            extra += "\n\n" + fiscalBlock(detailFiscal());
+          }
+          box.querySelector("[data-wa]").href = waLink(text + extra);
+        }
+        /* Cuando llega una cotización en vivo, el enlace de WhatsApp del
+           detalle se refresca con la paquetería elegida. */
+        detailQuoteRefresh = refreshWa;
+        var monBtn = box.querySelector("[data-dmonitor]");
+        monBtn.addEventListener("click", function () {
+          var on = monBtn.getAttribute("aria-pressed") !== "true";
+          monOn = on;
+          monBtn.setAttribute("aria-pressed", on ? "true" : "false");
+          monBtn.querySelector(".mon-title").textContent = on ? "Monitor agregado" : "Agregar monitor sugerido";
+          box.querySelector(".card-total").hidden = !on;
+          box.querySelector(".dep-label").textContent = on ? "Anticipo 75% + monitor" : "Anticipo 75%";
+          box.querySelector(".dep-amount").textContent = money(m.deposit + (on ? m.monitor.price : 0));
+          refreshWa();
+          box.setAttribute("data-monitor-on", on ? "1" : "0");
+        });
+        var dFields = box.querySelector("[data-dfactura-fields]");
+        var dErr = box.querySelector("[data-dfactura-error]");
+        /* Las opciones de régimen y uso del CFDI son las mismas del registro de pedido. */
+        box.querySelector("#d-regimen").innerHTML = document.getElementById("f-regimen").innerHTML;
+        box.querySelector("#d-uso").innerHTML = document.getElementById("f-uso").innerHTML;
+        function dVal(sel) { var el = box.querySelector(sel); return el ? el.value.trim() : ""; }
+        function detailFiscal() {
+          return {
+            rfc: dVal("#d-rfc").toUpperCase(),
+            razon: dVal("#d-razon"),
+            regimen: box.querySelector("#d-regimen").value,
+            cp: dVal("#d-cp"),
+            uso: box.querySelector("#d-uso").value,
+            email: dVal("#d-email-factura")
+          };
+        }
+        function validateDetailFiscal() {
+          var d = detailFiscal();
+          if (!/^[A-ZÑ&]{3,4}\d{6}[A-Z0-9]{3}$/.test(d.rfc)) return "Revisa tu RFC: deben ser 12 caracteres (persona moral) o 13 (persona física), tal como aparece en tu constancia.";
+          if (!d.razon) return "Escribe tu nombre completo o razón social tal como aparece en tu Constancia de Situación Fiscal.";
+          if (!d.regimen) return "Selecciona tu régimen fiscal: aparece en tu Constancia de Situación Fiscal.";
+          if (!/^\d{5}$/.test(d.cp)) return "Escribe el código postal de tu domicilio fiscal: son 5 dígitos, tal como aparece en tu constancia.";
+          if (!d.uso) return "Selecciona el uso del CFDI para tu factura.";
+          if (!d.email || d.email.indexOf("@") === -1 || d.email.indexOf(".") === -1) return "Escribe el correo a donde quieres que te enviemos tu factura (PDF y XML).";
+          return "";
+        }
+        /* Lo capturado aquí se copia al registro del pedido, para que el cliente
+           no tenga que volver a escribirlo y quede guardado antes de pagar. */
+        function syncDetailFiscal() {
+          document.getElementById("f-rfc").value = dVal("#d-rfc");
+          document.getElementById("f-razon").value = dVal("#d-razon");
+          document.getElementById("f-regimen").value = box.querySelector("#d-regimen").value;
+          document.getElementById("f-cp").value = dVal("#d-cp");
+          document.getElementById("f-uso").value = box.querySelector("#d-uso").value;
+          document.getElementById("f-email-factura").value = dVal("#d-email-factura");
+        }
+        ["#d-rfc", "#d-razon", "#d-regimen", "#d-cp", "#d-uso", "#d-email-factura"].forEach(function (sel) {
+          var el = box.querySelector(sel);
+          el.addEventListener("input", function () {
+            if (sel === "#d-rfc") el.value = el.value.toUpperCase().replace(/[^A-Z0-9&Ñ]/g, "");
+            if (sel === "#d-cp") el.value = el.value.replace(/\D/g, "").slice(0, 5);
+            dErr.textContent = "";
+            syncDetailFiscal();
+            refreshWa();
+          });
+          el.addEventListener("change", function () { syncDetailFiscal(); refreshWa(); });
+        });
+        box.querySelectorAll('input[name="dfactura"]').forEach(function (r) {
+          r.addEventListener("change", function () {
+            factOn = r.value === "si";
+            dFields.hidden = !factOn;
+            facturaPref = factOn;
+            facturaPrefPending = true;
+            refreshWa();
+          });
+        });
+        /* El pago es el último paso: desde el detalle solo se avanza al
+           registro (paso 3). Sin los datos del comprador —y sin los datos
+           fiscales si pidió factura— no se puede continuar. */
+        box.querySelector("[data-continue]").addEventListener("click", function () {
+          var bMsg = validateBuyer();
+          if (bMsg) {
+            regErr.textContent = bMsg;
+            buyerBox.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+          regErr.textContent = "";
+          syncBuyer();
+          if (factOn) {
+            var msg = validateDetailFiscal();
+            if (msg) {
+              dErr.textContent = msg;
+              dFields.scrollIntoView({ behavior: "smooth", block: "center" });
+              return;
+            }
+            dErr.textContent = "";
+            syncDetailFiscal();
+          }
+          facturaPref = factOn;
+          facturaPrefPending = true;
+          selectModel(m.id, null, monOn);
+          location.hash = "#/pedido";
+        });
+        /* Apartar por WhatsApp también es el registro: pide los mismos datos
+           y, si son válidos, desbloquea el paso de pago. */
+        box.querySelector("[data-wa]").addEventListener("click", function (ev) {
+          var bMsg = validateBuyer();
+          if (bMsg) {
+            ev.preventDefault();
+            regErr.textContent = bMsg;
+            buyerBox.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+          regErr.textContent = "";
+          syncBuyer();
+          if (factOn) {
+            var msg = validateDetailFiscal();
+            if (msg) {
+              ev.preventDefault();
+              dErr.textContent = msg;
+              dFields.scrollIntoView({ behavior: "smooth", block: "center" });
+              return;
+            }
+            dErr.textContent = "";
+            syncDetailFiscal();
+          }
+          registrationDone = true;
+        });
+        box.querySelector("[data-send-factura]").addEventListener("click", function () {
+          var bMsg = validateBuyer();
+          if (bMsg) {
+            regErr.textContent = bMsg;
+            buyerBox.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+          regErr.textContent = "";
+          var msg = validateDetailFiscal();
+          if (msg) {
+            dErr.textContent = msg;
+            dFields.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+          dErr.textContent = "";
+          syncDetailFiscal();
+          syncBuyer();
+          var b = buyerData();
+          var due = m.deposit + (monOn ? m.monitor.price : 0);
+          var lines = [
+            "Hola, quiero registrar mi pedido de una computadora Nova PC:",
+            "",
+            "• Nombre: " + b.name,
+            "• Correo: " + b.email,
+            "• Teléfono / WhatsApp: " + b.phone,
+            "• Dirección de entrega: " + b.street + ", Col. " + b.colonia + ", " + b.city + ", C.P. " + b.zip,
+            "• Envío a domicilio: " + shippingWaText(shippingFor(b.city, b.zip, m.id, monOn)),
+            "• Computadora: " + m.name + " (" + money(m.price) + ")",
+            monOn ? "• Monitor opcional: sí, " + m.monitor.name + " (" + money(m.monitor.price) + " al costo)" : "• Monitor opcional: no",
+            "• Anticipo a pagar: " + money(due),
+            restWaLine(m, shippingFor(b.city, b.zip, m.id, monOn)),
+            "• Factura: sí, requiero factura",
+            "",
+            fiscalBlock(detailFiscal()),
+            "",
+            "Capturé mis datos fiscales antes de pagar, para que puedas generar mi factura. Quedo al pendiente para pagar el anticipo y enviarte mi comprobante."
+          ];
+          registrationDone = true;
+          window.open(waLink(lines.join("\n")), "_blank");
+        });
+        /* Si ya había capturado su factura en otra computadora, se precarga. */
+        if (facturaPref) {
+          factOn = true;
+          box.querySelectorAll('input[name="dfactura"]').forEach(function (r) { r.checked = r.value === "si"; });
+          dFields.hidden = false;
+          box.querySelector("#d-rfc").value = document.getElementById("f-rfc").value;
+          box.querySelector("#d-razon").value = document.getElementById("f-razon").value;
+          box.querySelector("#d-regimen").value = document.getElementById("f-regimen").value;
+          box.querySelector("#d-cp").value = document.getElementById("f-cp").value;
+          box.querySelector("#d-uso").value = document.getElementById("f-uso").value;
+          box.querySelector("#d-email-factura").value = document.getElementById("f-email-factura").value;
+          refreshWa();
+        }
+        /* Datos del comprador: obligatorios para todos antes de pagar,
+           requieran factura o no. Se copian al registro del pedido. */
+        var buyerBox = box.querySelector("[data-buyer]");
+        var regErr = box.querySelector("[data-reg-error]");
+        function buyerData() {
+          return {
+            name: dVal("#d-name"),
+            email: dVal("#d-email"),
+            phone: dVal("#d-phone"),
+            street: dVal("#d-street"),
+            colonia: dVal("#d-colonia"),
+            city: box.querySelector("#d-city").value,
+            zip: dVal("#d-zip")
+          };
+        }
+        function validateBuyer() {
+          var b = buyerData();
+          if (!b.name) return "Escribe tu nombre para registrar tu pedido antes de pagar.";
+          if (!b.email || b.email.indexOf("@") === -1 || b.email.indexOf(".") === -1) return "Escribe un correo válido: ahí te mandaremos el estatus de tu computadora.";
+          if (b.phone.replace(/\D/g, "").length < 10) return "Escribe tu número de teléfono o WhatsApp (10 dígitos): te contactamos por ahí en cuanto registres tu pedido.";
+          if (!b.street) return "Escribe la calle y número donde te entregaremos tu computadora.";
+          if (!b.colonia) return "Escribe la colonia de tu dirección de entrega.";
+          if (!b.city) return "Selecciona tu ciudad de entrega: el envío es gratis en Guadalajara, Zapopan y Tonalá; en otras ciudades se cotiza con tu código postal.";
+          if (!/^\d{5}$/.test(b.zip)) return "Escribe el código postal de tu dirección de entrega (5 dígitos).";
+          return "";
+        }
+        function syncBuyer() {
+          document.getElementById("f-name").value = dVal("#d-name");
+          document.getElementById("f-email").value = dVal("#d-email");
+          document.getElementById("f-phone").value = dVal("#d-phone");
+          document.getElementById("f-street").value = dVal("#d-street");
+          document.getElementById("f-colonia").value = dVal("#d-colonia");
+          document.getElementById("f-city").value = box.querySelector("#d-city").value;
+          document.getElementById("f-zip").value = dVal("#d-zip");
+          updateOrderSummary();
+        }
+        /* Las opciones de ciudad son las mismas del registro de pedido. */
+        box.querySelector("#d-city").innerHTML = document.getElementById("f-city").innerHTML;
+        ["#d-name", "#d-email", "#d-phone", "#d-street", "#d-colonia", "#d-city", "#d-zip"].forEach(function (sel) {
+          var el = box.querySelector(sel);
+          el.addEventListener("input", function () {
+            if (sel === "#d-phone") el.value = el.value.replace(/[^0-9+ ]/g, "");
+            if (sel === "#d-zip") el.value = el.value.replace(/\D/g, "").slice(0, 5);
+            regErr.textContent = "";
+            syncBuyer();
+            refreshWa();
+          });
+          el.addEventListener("change", function () { syncBuyer(); refreshWa(); });
+        });
+        /* Si ya dejó sus datos en otra computadora, se precargan. */
+        box.querySelector("#d-name").value = document.getElementById("f-name").value;
+        box.querySelector("#d-email").value = document.getElementById("f-email").value;
+        box.querySelector("#d-phone").value = document.getElementById("f-phone").value;
+        box.querySelector("#d-street").value = document.getElementById("f-street").value;
+        box.querySelector("#d-colonia").value = document.getElementById("f-colonia").value;
+        box.querySelector("#d-city").value = document.getElementById("f-city").value;
+        box.querySelector("#d-zip").value = document.getElementById("f-zip").value;
+        refreshWa();
+        box.querySelector("[data-back]").addEventListener("click", function () {
+          scrollToCatalog = true;
+          location.hash = "#/inicio";
+        });
+        box.querySelectorAll("[data-nav]").forEach(function (b) {
+          b.addEventListener("click", function () { location.hash = "#/pc/" + b.getAttribute("data-nav"); });
+        });
+      }
+
+      /* ---------- Navegación entre vistas ---------- */
+      var scrollToCatalog = false;
+      var facturaPref = false;
+      var facturaPrefPending = false;
+      function showView(name) {
+        document.querySelectorAll("[data-view]").forEach(function (el) {
+          el.hidden = el.getAttribute("data-view") !== name;
+        });
+        if (name === "inicio" && scrollToCatalog) {
+          scrollToCatalog = false;
+          var c = document.getElementById("computadoras");
+          if (c) { c.scrollIntoView(); return; }
+        }
+        window.scrollTo(0, 0);
+      }
+      function route() {
+        var h = location.hash || "";
+        if (h.indexOf("#/pc/") === 0) {
+          renderDetail(h.slice(5));
+          showView("detalle");
+        } else if (h === "#/pedido") {
+          if (facturaPrefPending) { applyFacturaPref(); facturaPrefPending = false; }
+          showView("pedido");
+          if (registrationDone) unlockPayment(false);
+        } else if (h === "" || h.indexOf("#/") === 0) {
+          showView("inicio");
+        }
+      }
+      window.addEventListener("hashchange", route);
+      document.addEventListener("click", function (ev) {
+        if (!ev.target.closest) return;
+        var goPedido = ev.target.closest("[data-goto-pedido]");
+        if (goPedido) { location.hash = "#/pedido"; return; }
+        var goInicio = ev.target.closest("[data-goto-inicio]");
+        if (goInicio) { scrollToCatalog = true; location.hash = "#/inicio"; return; }
+        var a = ev.target.closest('a[href^="#"]');
+        if (!a) return;
+        var href = a.getAttribute("href");
+        if (href.length > 1 && href.indexOf("#/") !== 0) {
+          var target = document.querySelector(href);
+          if (target) {
+            var view = target.closest("[data-view]");
+            if (view && view.hidden) {
+              ev.preventDefault();
+              showView(view.getAttribute("data-view"));
+              target.scrollIntoView({ behavior: "smooth" });
+              history.replaceState(null, "", "#/inicio");
+            }
+          }
+        }
+      });
+
+      function fillSelects() {
+        var opts = MODELS.map(function (m) {
+          return '<option value="' + m.id + '">' + m.name + " — " + money(m.price) + "</option>";
+        }).join("");
+        document.getElementById("f-model").innerHTML = opts;
+        document.getElementById("mp-model").innerHTML = opts;
+      }
+
+      function modelById(id) {
+        for (var i = 0; i < MODELS.length; i++) if (MODELS[i].id === id) return MODELS[i];
+        return MODELS[0];
+      }
+
+      /* El pago (paso 4) permanece bloqueado hasta que el registro del pedido
+         (paso 3) se confirma por WhatsApp: sin registro no hay pago. */
+      var registrationDone = false;
+      var paymentUnlocked = false;
+      function unlockPayment(scroll) {
+        paymentUnlocked = true;
+        document.querySelectorAll("[data-lock-note]").forEach(function (n) { n.hidden = true; });
+        var td = document.querySelector("[data-transfer-data]");
+        if (td) td.hidden = false;
+        var un = document.getElementById("pay-unlocked");
+        if (un) un.hidden = false;
+        updateMp();
+        if (scroll) {
+          var p = document.getElementById("pago");
+          if (p) p.scrollIntoView({ behavior: "smooth" });
+        }
+      }
+
+      function updateMp() {
+        var m = modelById(document.getElementById("mp-model").value);
+        var monEl = document.querySelector('input[name="mpmon"]:checked');
+        var withMonitor = !!(monEl && monEl.value === "si");
+        var due = m.deposit + (withMonitor ? m.monitor.price : 0);
+        document.getElementById("mp-summary").innerHTML = withMonitor
+          ? "<strong>" + m.name + " con monitor</strong> (" + m.monitor.name + "): anticipo de <strong>" + money(due) + "</strong> hoy (75% de la PC + el monitor completo) y " + money(m.rest) + " a la entrega. Total con monitor: " + money(m.price + m.monitor.price) + "."
+          : "<strong>" + m.name + ":</strong> anticipo de <strong>" + money(m.deposit) + "</strong> hoy y " + money(m.rest) + " a la entrega. Precio total " + money(m.price) + ".";
+        var payBtn = document.getElementById("mp-pay");
+        if (!paymentUnlocked) {
+          payBtn.href = "#";
+          payBtn.textContent = "Primero registra tu pedido (paso 3)";
+          payBtn.classList.add("is-locked");
+        } else {
+          payBtn.href = withMonitor ? m.mpMonitor : m.mp;
+          payBtn.textContent = "Pagar anticipo de " + money(due) + " — " + m.name + (withMonitor ? " + monitor" : "");
+          payBtn.classList.remove("is-locked");
+        }
+      }
+
+      /* Envío a domicilio: gratis en Guadalajara, Zapopan y Tonalá (ahí NO se
+         llama al intermediario). Para otras ciudades se cotiza EN VIVO con
+         EnvíaTodo a través del intermediario, por JSONP (script con callback,
+         sin CORS): el cliente elige la paquetería en el resumen y ese costo se
+         suma al RESTO a pagar antes del despacho; el anticipo del 75% no
+         cambia (sus ligas de Mercado Pago son montos fijos).
+         RESPALDO: ante error, timeout, CP sin cobertura o respuesta sin
+         tarifas, la página se comporta como siempre: amount: null y
+         "por cotizar con mi código postal". La cotización jamás bloquea el
+         registro ni el pago. */
+      var ENVIATODO_QUOTE_URL = "https://nova-pc-cotizador.novapcgdl.workers.dev/";
+      var FREE_DELIVERY_CITIES = ["Guadalajara", "Zapopan", "Tonalá"];
+      /* Estado de cotización en memoria, por clave cp|modeloId|monitorSiNo. */
+      var quoteCache = {};
+      var quoteSeq = 0;
+      var detailQuoteRefresh = null;
+
+      function quoteKey(cp, modelId, withMonitor) {
+        return cp + "|" + modelId + "|" + (withMonitor ? "si" : "no");
+      }
+      function escHtml(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+      function shipEtaText(iso) {
+        if (!iso) return "";
+        /* El intermediario manda "2026-12-24 12:12:00": se normaliza a ISO
+           con "T" porque el motor de Safari no acepta el espacio. */
+        var raw = String(iso).replace(" ", "T");
+        var d = new Date(raw.length === 10 ? raw + "T12:00:00" : raw);
+        if (isNaN(d.getTime())) return "";
+        return "llega aprox. el " + d.toLocaleDateString("es-MX", { day: "numeric", month: "long" });
+      }
+      function serviceLabel(s) {
+        return String(s == null ? "" : s).replace(/_/g, " ").replace(/\s+/g, " ").trim();
+      }
+      function ensureQuote(cp, modelId, withMonitor) {
+        var key = quoteKey(cp, modelId, withMonitor);
+        var entry = quoteCache[key];
+        if (!entry) {
+          entry = { status: "loading", rates: [], selected: 0, timer: null, started: false };
+          quoteCache[key] = entry;
+        }
+        /* Debounce de ~600 ms: si la clave cambia mientras se teclea el CP,
+           solo se cotiza la última combinación. */
+        if (entry.status === "loading" && !entry.started && !entry.timer) {
+          entry.timer = setTimeout(function () {
+            entry.timer = null;
+            entry.started = true;
+            fetchQuote(key, cp, modelId, withMonitor);
+          }, 600);
+        }
+        return entry;
+      }
+      function fetchQuote(key, cp, modelId, withMonitor) {
+        var entry = quoteCache[key];
+        if (!entry) return;
+        var cbName = "__enviaQuote" + (++quoteSeq);
+        var settled = false;
+        var script = document.createElement("script");
+        function finish(ok, rates) {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          if (script.parentNode) script.parentNode.removeChild(script);
+          try { delete window[cbName]; } catch (e) { window[cbName] = undefined; }
+          var clean = [];
+          (rates || []).forEach(function (r) {
+            var t = Number(r && r.total);
+            if (r && r.service && !isNaN(t)) {
+              clean.push({ service: serviceLabel(r.service), total: t, estimated_date: r.estimated_date, delivery_mode: r.delivery_mode });
+            }
+          });
+          if (ok && clean.length) {
+            entry.status = "ok";
+            entry.rates = clean;
+            entry.selected = 0; /* la más barata queda seleccionada */
+          } else {
+            entry.status = "error";
+            entry.rates = [];
+          }
+          refreshShippingUI();
+        }
+        var timer = setTimeout(function () { finish(false, null); }, 12000);
+        window[cbName] = function (data) {
+          finish(!!(data && data.ok), data && data.rates ? data.rates : null);
+        };
+        script.onerror = function () { finish(false, null); };
+        script.src = ENVIATODO_QUOTE_URL + "?cp=" + encodeURIComponent(cp) +
+          "&modelo=" + encodeURIComponent(modelId) +
+          "&monitor=" + (withMonitor ? "si" : "no") +
+          "&callback=" + cbName;
+        document.head.appendChild(script);
+      }
+      function refreshShippingUI() {
+        updateOrderSummary();
+        if (detailQuoteRefresh) detailQuoteRefresh();
+      }
+      function shippingFor(city, zip, modelId, withMonitor) {
+        if (FREE_DELIVERY_CITIES.indexOf(city) !== -1) return { free: true, amount: 0 };
+        zip = (zip || "").trim();
+        if (!/^\d{5}$/.test(zip) || !modelId) return { free: false, amount: null, status: "idle" };
+        var entry = ensureQuote(zip, modelId, withMonitor);
+        if (entry.status === "ok" && entry.rates.length) {
+          var idx = Math.min(entry.selected, entry.rates.length - 1);
+          return {
+            free: false, amount: entry.rates[idx].total, rate: entry.rates[idx],
+            rates: entry.rates, selected: idx, key: quoteKey(zip, modelId, withMonitor), status: "ok"
+          };
+        }
+        return { free: false, amount: null, status: entry.status === "error" ? "error" : "loading" };
+      }
+      function shippingWaText(ship) {
+        if (ship.free) return "Gratis";
+        if (ship.amount !== null && ship.rate) {
+          var eta = shipEtaText(ship.rate.estimated_date);
+          return ship.rate.service + " — " + money(ship.amount) + (eta ? " (" + eta + ")" : "");
+        }
+        return "Por cotizar con mi código postal";
+      }
+      function restWaLine(m, ship) {
+        if (ship && !ship.free && ship.amount !== null && ship.rate) {
+          return "• Resto antes del despacho: " + money(m.rest + ship.amount) +
+            " (incluye envío de " + money(ship.amount) + " por " + ship.rate.service + ")";
+        }
+        return "• Resto a la entrega: " + money(m.rest);
+      }
+      function renderShipOptions(ship) {
+        var boxEl = document.getElementById("ship-options");
+        if (!boxEl) return;
+        if (!ship || ship.status !== "ok" || !ship.rates || !ship.rates.length) {
+          boxEl.hidden = true;
+          boxEl.innerHTML = "";
+          return;
+        }
+        var html = '<p class="ship-title">Elige tu paquetería:</p>';
+        ship.rates.forEach(function (r, i) {
+          var eta = shipEtaText(r.estimated_date);
+          html += '<label class="ship-opt"><input type="radio" name="shipopt" value="' + i + '"' +
+            (i === ship.selected ? " checked" : "") + " />" +
+            '<span class="ship-card"><span class="ship-name"><strong>' + escHtml(r.service) + "</strong>" +
+            (i === 0 ? '<span class="ship-best">Mejor precio</span>' : "") +
+            (eta ? "<small>" + eta + "</small>" : "") +
+            '</span><span class="ship-price">' + money(r.total) + "</span></span></label>";
+        });
+        boxEl.innerHTML = html;
+        boxEl.hidden = false;
+      }
+
+      function updateOrderSummary() {
+        var m = modelById(document.getElementById("f-model").value);
+        var withMonitor = document.getElementById("f-monitor").value === "si";
+        var due = m.deposit + (withMonitor ? m.monitor.price : 0);
+        var total = m.price + (withMonitor ? m.monitor.price : 0);
+        var city = document.getElementById("f-city").value;
+        var ship = shippingFor(city, document.getElementById("f-zip").value.trim(), m.id, withMonitor);
+        var shipLine, restText;
+        if (!city) {
+          shipLine = "Envío a domicilio: <strong>Gratis</strong> en Guadalajara, Zapopan y Tonalá; en otras ciudades se cotiza en tiempo real con tu código postal.";
+          restText = "Resto a la entrega: " + money(m.rest);
+        } else if (ship.free) {
+          shipLine = "Envío a domicilio: <strong>Gratis</strong> (" + city + ").";
+          restText = "Resto a la entrega: " + money(m.rest);
+        } else if (ship.status === "loading") {
+          shipLine = "Envío a domicilio: <strong>Cotizando envío en tiempo real…</strong>";
+          restText = "Resto a la entrega: " + money(m.rest) + " + envío por cotizar";
+        } else if (ship.status === "ok") {
+          var eta = shipEtaText(ship.rate.estimated_date);
+          shipLine = "Envío a domicilio: <strong>" + money(ship.amount) + "</strong> con " + escHtml(ship.rate.service) + (eta ? " · " + eta : "") + ".";
+          restText = "Resto antes del despacho: <strong>" + money(m.rest + ship.amount) + "</strong> (incluye envío de " + money(ship.amount) + " por " + escHtml(ship.rate.service) + ")";
+        } else {
+          shipLine = "Envío a domicilio: <strong>por cotizar</strong> con tu código postal (" + city + " está fuera de la zona de envío gratis).";
+          restText = "Resto a la entrega: " + money(m.rest);
+        }
+        var totalLine = ship.amount !== null
+          ? "Total con envío: <strong>" + money(total + ship.amount) + "</strong>."
+          : "Total con envío: <strong>" + money(total) + " + envío por cotizar</strong>.";
+        document.getElementById("order-summary").innerHTML =
+          "Tu pedido: <strong>" + m.name + "</strong> (" + money(m.price) + ")" +
+          (withMonitor ? " + monitor " + m.monitor.name + " (" + money(m.monitor.price) + " al costo)" : "") +
+          ". Anticipo a pagar hoy: <strong>" + money(due) + "</strong>. " + restText +
+          ". Entrega estimada: " + m.days + ".<br />" + shipLine + "<br />" + totalLine;
+        renderShipOptions(ship);
+      }
+
+      function selectModel(id, method, withMonitor) {
+        document.getElementById("f-model").value = id;
+        document.getElementById("mp-model").value = id;
+        if (method) {
+          var radios = document.querySelectorAll('input[name="method"]');
+          radios.forEach(function (r) { r.checked = r.value.indexOf(method) === 0; });
+        }
+        if (typeof withMonitor === "boolean") {
+          document.getElementById("f-monitor").value = withMonitor ? "si" : "no";
+          document.querySelectorAll('input[name="mpmon"]').forEach(function (r) { r.checked = (r.value === "si") === withMonitor; });
+        }
+        updateMp(); updateOrderSummary();
+      }
+
+      /* Filtros */
+      document.querySelectorAll(".chip").forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          document.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+          chip.setAttribute("aria-pressed", "true");
+          var f = chip.getAttribute("data-filter");
+          document.querySelectorAll(".card").forEach(function (card) {
+            var cats = card.getAttribute("data-cats").split(" ");
+            card.hidden = !(f === "todas" || cats.indexOf(f) !== -1);
+          });
+        });
+      });
+
+      /* Copiar cuentas */
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var num = btn.getAttribute("data-copy");
+          function done() {
+            btn.textContent = "¡Copiado!"; btn.classList.add("copied");
+            setTimeout(function () { btn.textContent = "Copiar"; btn.classList.remove("copied"); }, 2200);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(num).then(done, function () { fallback(); });
+          } else { fallback(); }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = num; document.body.appendChild(ta); ta.select();
+            try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = num; }
+            document.body.removeChild(ta);
+          }
+        });
+      });
+
+      /* Factura elegida en la página de detalle: se refleja en el registro */
+      function applyFacturaPref() {
+        document.querySelectorAll('input[name="factura"]').forEach(function (r) {
+          r.checked = (r.value === "si") === facturaPref;
+        });
+        syncFacturaFields();
+      }
+
+      /* Factura: mostrar / ocultar campos fiscales */
+      function facturaWanted() {
+        var el = document.querySelector('input[name="factura"]:checked');
+        return !!(el && el.value === "si");
+      }
+      function syncFacturaFields() {
+        var box = document.getElementById("factura-fields");
+        var on = facturaWanted();
+        box.hidden = !on;
+        if (on) {
+          var mainEmail = document.getElementById("f-email").value.trim();
+          var fEmail = document.getElementById("f-email-factura");
+          if (mainEmail && !fEmail.value.trim()) fEmail.value = mainEmail;
+        }
+      }
+      document.querySelectorAll('input[name="factura"]').forEach(function (r) {
+        r.addEventListener("change", syncFacturaFields);
+      });
+      document.getElementById("f-rfc").addEventListener("input", function () {
+        this.value = this.value.toUpperCase().replace(/[^A-Z0-9&Ñ]/g, "");
+      });
+      document.getElementById("f-cp").addEventListener("input", function () {
+        this.value = this.value.replace(/\D/g, "").slice(0, 5);
+      });
+      syncFacturaFields();
+
+      /* Formulario de pedido -> WhatsApp */
+      document.getElementById("order-form").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var name = document.getElementById("f-name").value.trim();
+        var email = document.getElementById("f-email").value.trim();
+        var phone = document.getElementById("f-phone").value.trim();
+        var err = document.getElementById("form-error");
+        if (!name) { err.textContent = "Escribe tu nombre para registrar tu pedido."; return; }
+        if (!email || email.indexOf("@") === -1 || email.indexOf(".") === -1) {
+          err.textContent = "Escribe un correo válido: ahí te mandaremos el estatus de tu computadora.";
+          return;
+        }
+        if (phone.replace(/\D/g, "").length < 10) {
+          err.textContent = "Escribe tu número de teléfono o WhatsApp (10 dígitos): te contactamos por ahí en cuanto registres tu pedido.";
+          document.getElementById("f-phone").focus();
+          return;
+        }
+        var street = document.getElementById("f-street").value.trim();
+        var colonia = document.getElementById("f-colonia").value.trim();
+        var city = document.getElementById("f-city").value;
+        var zip = document.getElementById("f-zip").value.trim();
+        if (!street) { err.textContent = "Escribe la calle y número donde te entregaremos tu computadora."; document.getElementById("f-street").focus(); return; }
+        if (!colonia) { err.textContent = "Escribe la colonia de tu dirección de entrega."; document.getElementById("f-colonia").focus(); return; }
+        if (!city) { err.textContent = "Selecciona tu ciudad de entrega: el envío es gratis en Guadalajara, Zapopan y Tonalá; en otras ciudades se cotiza con tu código postal."; document.getElementById("f-city").focus(); return; }
+        if (!/^\d{5}$/.test(zip)) { err.textContent = "Escribe el código postal de tu dirección de entrega (5 dígitos)."; document.getElementById("f-zip").focus(); return; }
+        var wantsFactura = facturaWanted();
+        var fRfc = "", fRazon = "", fRegimen = "", fCp = "", fUso = "", fEmailFactura = "";
+        if (wantsFactura) {
+          fRfc = document.getElementById("f-rfc").value.trim().toUpperCase();
+          fRazon = document.getElementById("f-razon").value.trim();
+          fRegimen = document.getElementById("f-regimen").value;
+          fCp = document.getElementById("f-cp").value.trim();
+          fUso = document.getElementById("f-uso").value;
+          fEmailFactura = document.getElementById("f-email-factura").value.trim();
+          if (!/^[A-ZÑ&]{3,4}\d{6}[A-Z0-9]{3}$/.test(fRfc)) {
+            err.textContent = "Revisa tu RFC: deben ser 12 caracteres (persona moral) o 13 (persona física), tal como aparece en tu constancia.";
+            document.getElementById("f-rfc").focus();
+            return;
+          }
+          if (!fRazon) { err.textContent = "Escribe tu nombre completo o razón social tal como aparece en tu Constancia de Situación Fiscal."; document.getElementById("f-razon").focus(); return; }
+          if (!fRegimen) { err.textContent = "Selecciona tu régimen fiscal: aparece en tu Constancia de Situación Fiscal."; document.getElementById("f-regimen").focus(); return; }
+          if (!/^\d{5}$/.test(fCp)) { err.textContent = "Escribe el código postal de tu domicilio fiscal: son 5 dígitos, tal como aparece en tu constancia."; document.getElementById("f-cp").focus(); return; }
+          if (!fUso) { err.textContent = "Selecciona el uso del CFDI para tu factura."; document.getElementById("f-uso").focus(); return; }
+          if (!fEmailFactura || fEmailFactura.indexOf("@") === -1 || fEmailFactura.indexOf(".") === -1) {
+            err.textContent = "Escribe el correo a donde quieres que te enviemos tu factura (PDF y XML).";
+            document.getElementById("f-email-factura").focus();
+            return;
+          }
+        }
+        err.textContent = "";
+        var m = modelById(document.getElementById("f-model").value);
+        var withMonitor = document.getElementById("f-monitor").value === "si";
+        var method = document.querySelector('input[name="method"]:checked').value;
+        var notes = document.getElementById("f-notes").value.trim();
+        var due = m.deposit + (withMonitor ? m.monitor.price : 0);
+        /* Envío: gratis en zona local; con tarifa en vivo si ya se cotizó y se
+           eligió paquetería; si no, el texto de siempre ("por cotizar"). */
+        var ship = shippingFor(city, zip, m.id, withMonitor);
+        var shipLines;
+        if (ship.free) {
+          shipLines = ["• Envío a domicilio: Gratis"];
+        } else if (ship.amount !== null && ship.rate) {
+          shipLines = [
+            "• Paquetería elegida: " + ship.rate.service,
+            "• Costo de envío: " + money(ship.amount)
+          ];
+          var etaTxt = shipEtaText(ship.rate.estimated_date);
+          if (etaTxt) shipLines.push("• Fecha estimada de entrega: " + etaTxt);
+          shipLines.push("• Total con envío: " + money(m.price + (withMonitor ? m.monitor.price : 0) + ship.amount));
+        } else {
+          shipLines = ["• Envío a domicilio: Por cotizar con mi código postal"];
+        }
+        var lines = [
+          "Hola, quiero registrar mi pedido de una computadora Nova PC:",
+          "",
+          "• Nombre: " + name,
+          "• Correo: " + email,
+          "• Teléfono / WhatsApp: " + phone,
+          "• Dirección de entrega: " + street + ", Col. " + colonia + ", " + city + ", C.P. " + zip
+        ].concat(shipLines, [
+          "• Computadora: " + m.name + " (" + money(m.price) + ")",
+          withMonitor ? "• Monitor opcional: sí, " + m.monitor.name + " (" + money(m.monitor.price) + " al costo)" : "• Monitor opcional: no",
+          "• Anticipo a pagar (75%" + (withMonitor ? " + monitor" : "") + "): " + money(due),
+          "• Liga de Mercado Pago para el anticipo: " + (withMonitor ? m.mpMonitor : m.mp),
+          restWaLine(m, ship),
+          "• Método de pago del anticipo: " + method,
+          "• Factura: " + (wantsFactura ? "sí, requiero factura" : "no necesito factura")
+        ]);
+        if (wantsFactura) {
+          lines.push(
+            "",
+            "DATOS PARA MI FACTURA (CFDI):",
+            "• RFC: " + fRfc,
+            "• Nombre / razón social: " + fRazon,
+            "• Régimen fiscal: " + fRegimen,
+            "• Código postal (domicilio fiscal): " + fCp,
+            "• Uso del CFDI: " + fUso,
+            "• Correo para la factura: " + fEmailFactura
+          );
+        }
+        if (notes) lines.push("• Nota: " + notes);
+        lines.push("", "Quedo al pendiente para pagar el anticipo y enviarte mi comprobante.");
+        window.open(waLink(lines.join("\n")), "_blank");
+        registrationDone = true;
+        unlockPayment(true);
+      });
+
+      /* Cotización personalizada por presupuesto -> WhatsApp */
+      var budgetInput = document.getElementById("c-budget");
+      var budgetRange = document.getElementById("c-budget-range");
+      var budgetHint = document.getElementById("budget-hint");
+
+      function budgetMessage(n) {
+        if (!n || isNaN(n)) return "Escribe tu presupuesto y te decimos qué es lo mejor que se puede armar con ese dinero.";
+        if (n < 7900) return "Con <strong>" + money(n) + "</strong> quedas por debajo de la Esencial (" + money(7900) + "): te decimos qué se puede armar o cuánto falta para llegar a ella, sin compromiso.";
+        if (n < 12500) return "Con <strong>" + money(n) + "</strong> estás en el rango de la <strong>Esencial</strong> (" + money(7900) + ") y sus mejoras: ideal para escuela, tareas y Office.";
+        if (n < 14700) return "Con <strong>" + money(n) + "</strong> alcanzas la <strong>Preparatoria</strong> (" + money(12500) + "): 16 GB de RAM y SSD rápido para clases y tareas.";
+        if (n < 27500) return "Con <strong>" + money(n) + "</strong> estás entre la <strong>Oficina</strong> (" + money(14700) + ") y una gamer de entrada: te ajustamos el paquete a tu uso exacto.";
+        if (n < 31400) return "Con <strong>" + money(n) + "</strong> alcanzas la <strong>Gamer Arena</strong> (" + money(27500) + ") con tarjeta de video dedicada para jugar en 1080p.";
+        if (n < 56200) return "Con <strong>" + money(n) + "</strong> estás en el rango de <strong>Arquitectura Estudio</strong> (" + money(31400) + ") y mejoras: 32 GB de RAM y video dedicado para renders.";
+        if (n < 63800) return "Con <strong>" + money(n) + "</strong> alcanzas la <strong>Gamer Pro</strong> (" + money(56200) + ") en plataforma AM5 con DDR5, lista para crecer por años.";
+        return "Con <strong>" + money(n) + "</strong> llegas a lo más completo del catálogo, la <strong>Arquitectura Pro</strong> (" + money(63800) + "), o a un paquete todavía más a tu medida.";
+      }
+
+      function syncBudget(fromRange) {
+        var n = parseInt(fromRange ? budgetRange.value : budgetInput.value, 10);
+        if (!isNaN(n)) {
+          if (fromRange) budgetInput.value = n;
+          else if (n >= 5000 && n <= 70000) budgetRange.value = n;
+        }
+        budgetHint.innerHTML = budgetMessage(n);
+      }
+      budgetInput.addEventListener("input", function () { syncBudget(false); });
+      budgetRange.addEventListener("input", function () { syncBudget(true); });
+      document.querySelectorAll("[data-budget]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          budgetInput.value = b.getAttribute("data-budget");
+          syncBudget(false);
+          budgetInput.focus();
+        });
+      });
+      syncBudget(true);
+
+      document.getElementById("custom-form").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var cname = document.getElementById("c-name").value.trim();
+        var cemail = document.getElementById("c-email").value.trim();
+        var budget = parseInt(budgetInput.value, 10);
+        var cerr = document.getElementById("custom-error");
+        if (!cname) { cerr.textContent = "Escribe tu nombre para preparar tu cotización."; return; }
+        if (!cemail || cemail.indexOf("@") === -1 || cemail.indexOf(".") === -1) {
+          cerr.textContent = "Escribe un correo válido: ahí te mandaremos tu cotización personalizada.";
+          return;
+        }
+        if (!budget || isNaN(budget) || budget < 1000) {
+          cerr.textContent = "Escribe tu presupuesto en pesos para armarte el paquete ideal.";
+          return;
+        }
+        cerr.textContent = "";
+        var cuse = document.getElementById("c-use").value;
+        var cmonitor = document.getElementById("c-monitor").value;
+        var cfacturaEl = document.getElementById("c-factura");
+        var cfactura = cfacturaEl ? cfacturaEl.value : "Todavía no sé";
+        var cnotes = document.getElementById("c-notes").value.trim();
+        var deposit = Math.round(budget * 0.75);
+        var lines = [
+          "Hola, quiero una computadora personalizada según mi presupuesto:",
+          "",
+          "• Nombre: " + cname,
+          "• Correo: " + cemail,
+          "• Mi presupuesto: " + money(budget) + " MXN",
+          "• Uso principal: " + cuse,
+          "• Monitor: " + cmonitor,
+          "• Factura: " + cfactura,
+          "• Anticipo estimado (75%): " + money(deposit)
+        ];
+        if (cnotes) lines.push("• Nota: " + cnotes);
+        lines.push("", "¿Me armas el paquete ideal con ese presupuesto y me mandas la cotización con los componentes?");
+        window.open(waLink(lines.join("\n")), "_blank");
+      });
+
+      /* Modelo y monitor se comparten entre la tarjeta de pago y el registro
+         del pedido: cambiar cualquiera de los dos controles actualiza la
+         liga de pago, el anticipo mostrado y el resumen del pedido. */
+      function syncMonitor(withMonitor) {
+        document.getElementById("f-monitor").value = withMonitor ? "si" : "no";
+        document.querySelectorAll('input[name="mpmon"]').forEach(function (r) { r.checked = (r.value === "si") === withMonitor; });
+        updateMp(); updateOrderSummary();
+      }
+      function syncModel(id) {
+        document.getElementById("f-model").value = id;
+        document.getElementById("mp-model").value = id;
+        updateMp(); updateOrderSummary();
+      }
+      document.getElementById("f-model").addEventListener("change", function () { syncModel(this.value); });
+      document.getElementById("f-monitor").addEventListener("change", function () { syncMonitor(this.value === "si"); });
+      document.getElementById("mp-model").addEventListener("change", function () { syncModel(this.value); });
+      document.querySelectorAll('input[name="mpmon"]').forEach(function (r) {
+        r.addEventListener("change", function () { syncMonitor(this.value === "si"); });
+      });
+      /* El resumen del pedido refleja la ciudad y el CP de entrega:
+         envío gratis o por cotizar, y el total con envío. */
+      document.getElementById("f-city").addEventListener("change", updateOrderSummary);
+      document.getElementById("f-zip").addEventListener("input", function () {
+        this.value = this.value.replace(/\D/g, "").slice(0, 5);
+        updateOrderSummary();
+      });
+      /* Cambiar la paquetería elegida recalcula el resumen al instante. */
+      document.getElementById("ship-options").addEventListener("change", function (ev) {
+        var t = ev.target;
+        if (!t || t.name !== "shipopt") return;
+        var m = modelById(document.getElementById("f-model").value);
+        var withMonitor = document.getElementById("f-monitor").value === "si";
+        var zip = document.getElementById("f-zip").value.trim();
+        var entry = quoteCache[quoteKey(zip, m.id, withMonitor)];
+        if (entry) entry.selected = parseInt(t.value, 10) || 0;
+        updateOrderSummary();
+      });
+      /* Sin registro confirmado, la liga de Mercado Pago no lleva a ningún pago. */
+      document.getElementById("mp-pay").addEventListener("click", function (ev) {
+        if (!paymentUnlocked) {
+          ev.preventDefault();
+          document.getElementById("pedido").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      renderCards();
+      fillSelects();
+      updateMp();
+      updateOrderSummary();
+      route();
+    </script>
+  </body>
+</html>
